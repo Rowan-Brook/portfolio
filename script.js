@@ -364,8 +364,7 @@ function renderLanguageOptions() {
   if (!langMenu) return;
   langMenu.innerHTML = LANGUAGES.map(lang => {
     const active = lang.code === currentLang;
-    const activeStyle = active ? "background: var(--accent-soft); color: var(--accent);" : "";
-    return `<button type="button" data-lang="${lang.code}" class="lang-option w-full text-start px-3 py-2 rounded-xl text-xs font-medium flex items-center justify-between gap-2 cursor-pointer ${active ? "font-semibold" : ""}" style="${activeStyle}"><span>${lang.label}</span>${active ? "<span>✓</span>" : ""}</button>`;
+    return `<button type="button" data-lang="${lang.code}" class="lang-option${active ? " active" : ""}"><span>${lang.label}</span>${active ? "<span>✓</span>" : ""}</button>`;
   }).join("");
 }
 
@@ -406,11 +405,9 @@ function setTheme(theme) {
   try { localStorage.setItem("site_theme", currentTheme); } catch (e) {}
   document.documentElement.setAttribute("data-theme", currentTheme);
 
-  const sunIcon = document.getElementById("themeIconSun");
-  const moonIcon = document.getElementById("themeIconMoon");
-  if (sunIcon && moonIcon) {
-    sunIcon.classList.toggle("hidden", currentTheme === "light");
-    moonIcon.classList.toggle("hidden", currentTheme === "dark");
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeMeta) {
+    themeMeta.setAttribute("content", currentTheme === "light" ? "#FAF8F4" : "#121615");
   }
 }
 
@@ -483,21 +480,6 @@ function initPage() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeLangPopover();
-  });
-
-  document.querySelectorAll(".card-3d").forEach(card => {
-    card.addEventListener("pointermove", (e) => {
-      if (e.pointerType !== "mouse") return;
-      const rect = card.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      const rotateY = (x * 4).toFixed(2);
-      const rotateX = (-y * 4).toFixed(2);
-      card.style.transform = `translate3d(0, -6px, 14px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-    });
-    card.addEventListener("pointerleave", () => {
-      card.style.transform = "";
-    });
   });
 }
 

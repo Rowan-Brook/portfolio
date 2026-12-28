@@ -1,252 +1,254 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#121615">
   <title>Nodirjon Tolipov - Rowan Brook</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <style>
-    .reveal-scroll {
-      opacity: 1 !important;
-      transform: none !important;
-    }
-  </style>
+  <meta name="description" content="Personal portfolio of Nodirjon Tolipov (Rowan Brook) - operations, analytical systems, education, and founder of the Safe Haven initiative.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("site_theme");
+        if (t === "light" || t === "dark") {
+          document.documentElement.setAttribute("data-theme", t);
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", t === "light" ? "#FAF8F4" : "#121615");
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="antialiased">
-  <div class="ambient-canvas" aria-hidden="true">
-    <div class="ambient-orb orb-1"></div>
-    <div class="ambient-orb orb-2"></div>
-    <div class="ambient-orb orb-3"></div>
-  </div>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="top-header-bar sticky top-0 z-40 reveal-on-load" style="--delay: 0ms;">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 md:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
-      <div id="liveDate" class="text-xs sm:text-sm font-medium leading-tight whitespace-pre-line shrink-0" style="color: var(--accent);"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div id="liveDate" class="live-date"></div>
 
-      <div class="flex items-center gap-2 shrink-0">
+      <div class="header-controls">
         <button
           type="button"
           id="themeToggleBtn"
-          aria-label="Toggle theme"
-          class="pill-control w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center cursor-pointer"
+          aria-label="Toggle color theme"
+          class="control-btn control-icon-btn"
         >
-          <span id="themeIconSun" class="text-base leading-none" aria-hidden="true">☀️</span>
-          <span id="themeIconMoon" class="hidden text-base leading-none" aria-hidden="true">🌙</span>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
         </button>
 
-        <div class="relative" id="langDropdownWrap">
+        <div class="lang-dropdown" id="langDropdownWrap">
           <button
             type="button"
             id="langToggleBtn"
-            aria-haspopup="true"
+            aria-haspopup="listbox"
             aria-expanded="false"
             aria-label="Select Language"
-            class="pill-control h-9 sm:h-10 px-3.5 rounded-full flex items-center gap-1.5 text-xs font-semibold tracking-wide cursor-pointer"
+            class="control-btn"
           >
-            <span id="currentLangCode" style="color: var(--accent);">EN</span>
-            <svg id="langChevron" class="w-3.5 h-3.5 chevron-smooth opacity-70" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <span id="currentLangCode" class="lang-code">EN</span>
+            <svg id="langChevron" class="chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
               <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
             </svg>
           </button>
 
-          <div id="langPopover" role="listbox" aria-label="Languages" class="dropdown-panel dropdown-hidden absolute end-0 mt-2.5 w-48 rounded-2xl p-2 z-50">
-            <div id="langMenu" class="max-h-60 overflow-y-auto overscroll-contain space-y-0.5 pe-0.5"></div>
+          <div id="langPopover" role="listbox" aria-label="Languages" class="dropdown-panel dropdown-hidden">
+            <div id="langMenu" class="lang-menu"></div>
           </div>
         </div>
       </div>
     </div>
   </header>
 
-  <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 md:px-8 pt-6 pb-16">
-    <main id="view-about">
-      <section class="min-h-[42vh] sm:min-h-[48vh] flex flex-col justify-center pt-4 pb-14 sm:pt-8 sm:pb-20">
-        <div class="max-w-2xl">
-          <h1 class="hero-title font-serif-editorial text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-tight reveal-on-load" style="--delay: 60ms;">
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <h1 class="hero-title">
             <span data-i18n="heroTitle">Hi, I'm Nodirjon!</span>
-            <span class="block mt-1.5 text-lg sm:text-2xl font-normal italic tracking-normal" style="color: var(--text-muted);">Rowan Brook</span>
+            <span class="hero-alias">Rowan Brook</span>
           </h1>
 
-          <p data-i18n="heroTagline" class="mt-5 text-lg sm:text-2xl font-semibold leading-snug hero-gradient-text reveal-on-load" style="--delay: 140ms;">
+          <p data-i18n="heroTagline" class="hero-tagline">
             Drawn to the rhythm where order turns into chaos - and finding the quiet logic that brings it back.
           </p>
 
-          <div class="mt-6 text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);">
-            <p data-i18n="heroLine1" class="reveal-on-load" style="--delay: 220ms;">
-              I enjoy looking past the surface of complex systems, ideas, and people - tracing hidden patterns until noise settles into clarity.
-            </p>
-          </div>
+          <p data-i18n="heroLine1" class="hero-lead">
+            I enjoy looking past the surface of complex systems, ideas, and people - tracing hidden patterns until noise settles into clarity.
+          </p>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <div class="space-y-10">
-        <section class="reveal-scroll is-visible">
-          <div class="flex items-center justify-between mb-3.5">
-            <h2 data-i18n="expSectionTitle" class="font-serif-editorial text-2xl sm:text-3xl font-bold tracking-tight">What I've Been Doing</h2>
-          </div>
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="expSectionTitle" class="section-heading">What I've Been Doing</h2>
 
-          <article class="surface-card card-3d card-glow-emerald rounded-3xl p-6 sm:p-8">
-            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
-              <div>
-                <span data-i18n="expTag" class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-2.5 badge-accent">Operations &amp; Safety</span>
-                <h3 data-i18n="expRoleTitle" class="font-serif-editorial text-xl sm:text-2xl font-bold">Road Transport Health and Safety Manager</h3>
-                <p data-i18n="expRoleSub" class="mt-1 text-sm font-medium" style="color: var(--text-secondary);">Safety &amp; Fleet Department (US Logistics)</p>
-              </div>
-              <span data-i18n="expDateRange" class="self-start inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold shrink-0 badge-warm">Apr 2026 - Nov 2026</span>
+        <article class="entry">
+          <div class="entry-top">
+            <div>
+              <span data-i18n="expTag" class="tag tag-accent">Operations &amp; Safety</span>
+              <h3 data-i18n="expRoleTitle" class="entry-title">Road Transport Health and Safety Manager</h3>
+              <p data-i18n="expRoleSub" class="entry-sub">Safety &amp; Fleet Department (US Logistics)</p>
             </div>
+            <span data-i18n="expDateRange" class="entry-date">Apr 2026 - Nov 2026</span>
+          </div>
 
-            <div class="mt-5">
-              <button type="button" id="expDetailsToggle" aria-expanded="false" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold cursor-pointer hover:opacity-80 transition-opacity" style="color: var(--accent);">
-                <span id="expDetailsLabel" data-i18n="showDetails">Show details</span>
-                <svg id="expDetailsChevron" class="w-4 h-4 chevron-smooth" viewBox="0 0 20 20" fill="currentColor">
-                  <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
-                </svg>
-              </button>
-              <div id="expDetailsBody" class="details-body">
-                <div class="details-inner pt-4 border-t" style="border-color: var(--border-subtle);">
-                  <ul class="space-y-2.5 text-xs sm:text-sm leading-relaxed list-disc ps-5" style="color: var(--text-secondary);">
-                    <li data-i18n="expBullet1">Oversaw DOT &amp; FMCSA regulatory compliance, driver safety audits, and electronic logging device (ELD) analytics across interstate fleet operations.</li>
-                    <li data-i18n="expBullet2">Designed structured risk-mitigation workflows and incident prevention protocols, reducing operational violations and improving fleet reliability.</li>
-                    <li data-i18n="expBullet3">Coordinated cross-functional safety reporting and quantitative performance tracking for dispatch and leadership teams.</li>
-                  </ul>
-                </div>
-              </div>
+          <button type="button" id="expDetailsToggle" aria-expanded="false" class="details-toggle">
+            <span id="expDetailsLabel" data-i18n="showDetails">Show details</span>
+            <svg id="expDetailsChevron" class="chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </button>
+
+          <div id="expDetailsBody" class="details-body">
+            <div class="details-inner">
+              <ul class="details-list">
+                <li data-i18n="expBullet1">Oversaw DOT &amp; FMCSA regulatory compliance, driver safety audits, and electronic logging device (ELD) analytics across interstate fleet operations.</li>
+                <li data-i18n="expBullet2">Designed structured risk-mitigation workflows and incident prevention protocols, reducing operational violations and improving fleet reliability.</li>
+                <li data-i18n="expBullet3">Coordinated cross-functional safety reporting and quantitative performance tracking for dispatch and leadership teams.</li>
+              </ul>
             </div>
-          </article>
-        </section>
-
-        <section class="reveal-scroll is-visible">
-          <div class="flex items-center justify-between mb-3.5">
-            <h2 data-i18n="eduSectionTitle" class="font-serif-editorial text-2xl sm:text-3xl font-bold tracking-tight">Education Path</h2>
           </div>
+        </article>
+      </div>
+    </section>
 
-          <div class="grid grid-cols-1 gap-5">
-            <article class="surface-card card-3d card-glow-amber rounded-3xl p-6 sm:p-7 flex flex-col justify-between relative overflow-hidden">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-3.5">
-                  <span data-i18n="lyceumBadge" class="text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full badge-warm">Academic Lyceum</span>
-                  <span class="text-xs font-medium" style="color: var(--text-muted);">Tashkent</span>
-                </div>
-                <h3 data-i18n="lyceumTitle" class="font-serif-editorial text-lg sm:text-xl font-bold leading-snug">Academic Lyceum of Westminster International University in Tashkent</h3>
-                <p data-i18n="lyceumSub" class="mt-2 text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">Where the habit of structured thinking, economics, and late-night problem sets officially started.</p>
-              </div>
-              <div class="mt-5 pt-3 border-t flex items-center justify-between text-xs" style="border-color: var(--border-subtle); color: var(--text-muted);">
-                <span data-i18n="lyceumStep">Foundation · Step 01</span>
-                <a href="https://lyceum.wiut.uz/en/" target="_blank" rel="noopener noreferrer" class="edu-ext-link inline-flex items-center gap-1 font-semibold" style="color: var(--warm);">
-                  <span>ALWIUT</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </article>
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="eduSectionTitle" class="section-heading">Education Path</h2>
 
-            <article class="surface-card card-3d card-glow-indigo rounded-3xl p-6 sm:p-7 flex flex-col justify-between relative overflow-hidden">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-3.5">
-                  <span data-i18n="eduBadge" class="text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full badge-secondary">University</span>
-                  <span class="text-xs font-medium" style="color: var(--text-muted);">Tashkent</span>
-                </div>
-                <h3 data-i18n="eduUniTitle" class="font-serif-editorial text-lg sm:text-xl font-bold leading-snug">Westminster International University in Tashkent (WIUT)</h3>
-                <p data-i18n="eduDegree" class="mt-2 text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">Business Administration &amp; Analytical Systems - turning numbers, markets, and logic into practical decisions.</p>
-              </div>
-              <div class="mt-5 pt-3 border-t flex items-center justify-between text-xs" style="border-color: var(--border-subtle); color: var(--text-muted);">
-                <span data-i18n="uniStep">Current · Step 02</span>
-                <a href="https://www.wiut.uz/" target="_blank" rel="noopener noreferrer" class="edu-ext-link inline-flex items-center gap-1 font-semibold" style="color: var(--secondary);">
-                  <span>WIUT</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="reveal-scroll is-visible">
-          <div class="flex items-center justify-between mb-3.5">
-            <h2 data-i18n="initSectionTitle" class="font-serif-editorial text-2xl sm:text-3xl font-bold tracking-tight">Initiatives</h2>
-          </div>
-
-          <article class="surface-card card-3d card-glow-emerald rounded-3xl p-6 sm:p-7">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div class="flex items-start gap-4">
-                <img src="sh-logo-mark.png" alt="Safe Haven SH Logo" onerror="this.style.display='none'" class="w-11 h-11 sm:w-12 sm:h-12 object-contain logo-mark-3d shrink-0 mt-0.5" />
-                <div>
-                  <div class="flex flex-wrap items-center gap-2.5">
-                    <h3 class="font-serif-editorial text-xl sm:text-2xl font-bold">Safe Haven</h3>
-                    <span data-i18n="initBadge" class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full badge-accent">Founder · Social Initiative</span>
-                  </div>
-                  <p data-i18n="initDesc" class="mt-2 text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">
-                    An early-stage non-commercial educational initiative focused on barrier-free applied IT training, psychological resilience, and an ethical self-sustaining support model.
-                  </p>
-                </div>
-              </div>
-              <a
-                href="https://rowan-brook.github.io/safehaven.org/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="self-start sm:self-center inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold shrink-0 badge-accent transition-transform hover:-translate-y-0.5"
-              >
-                <span data-i18n="initStatus">Visit Platform</span>
+        <div class="entry-list">
+          <article class="entry">
+            <div class="entry-meta-row">
+              <span data-i18n="lyceumBadge" class="tag tag-warm">Academic Lyceum</span>
+              <span class="entry-location">Tashkent</span>
+            </div>
+            <h3 data-i18n="lyceumTitle" class="entry-title">Academic Lyceum of Westminster International University in Tashkent</h3>
+            <p data-i18n="lyceumSub" class="entry-sub">Where the habit of structured thinking, economics, and late-night problem sets officially started.</p>
+            <div class="entry-footer">
+              <span data-i18n="lyceumStep">Foundation · Step 01</span>
+              <a href="https://lyceum.wiut.uz/en/" target="_blank" rel="noopener noreferrer" class="inline-link inline-link-warm">
+                <span>ALWIUT</span>
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
           </article>
-        </section>
-      </div>
-    </main>
 
-    <footer class="mt-20 pt-6 border-t space-y-4 text-xs reveal-scroll is-visible" style="border-color: var(--border-subtle); color: var(--text-muted);">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div class="flex flex-wrap items-center gap-2">
-          <a href="https://github.com/Rowan-Brook" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub" class="footer-icon-chip">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <article class="entry">
+            <div class="entry-meta-row">
+              <span data-i18n="eduBadge" class="tag tag-secondary">University</span>
+              <span class="entry-location">Tashkent</span>
+            </div>
+            <h3 data-i18n="eduUniTitle" class="entry-title">Westminster International University in Tashkent (WIUT)</h3>
+            <p data-i18n="eduDegree" class="entry-sub">Business Administration &amp; Analytical Systems - turning numbers, markets, and logic into practical decisions.</p>
+            <div class="entry-footer">
+              <span data-i18n="uniStep">Current · Step 02</span>
+              <a href="https://www.wiut.uz/" target="_blank" rel="noopener noreferrer" class="inline-link inline-link-secondary">
+                <span>WIUT</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="initSectionTitle" class="section-heading">Initiatives</h2>
+
+        <article class="entry">
+          <div class="initiative-row">
+            <div class="initiative-main">
+              <span class="sh-mark-flat" role="img" aria-label="Safe Haven logo mark"></span>
+              <div>
+                <div class="initiative-title-row">
+                  <h3 class="entry-title">Safe Haven</h3>
+                  <span data-i18n="initBadge" class="tag tag-accent">Founder · Social Initiative</span>
+                </div>
+                <p data-i18n="initDesc" class="entry-sub">
+                  An early-stage non-commercial educational initiative focused on barrier-free applied IT training, psychological resilience, and an ethical self-sustaining support model.
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="https://rowan-brook.github.io/safehaven.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="initiative-cta"
+            >
+              <span data-i18n="initStatus">Visit Platform</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="social-row">
+          <a href="https://github.com/Rowan-Brook" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
             </svg>
           </a>
 
-          <a href="https://www.linkedin.com/in/nodirjontolipov-finance-accounting238" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="footer-icon-chip">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <a href="https://www.linkedin.com/in/nodirjontolipov-finance-accounting238" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
             </svg>
           </a>
 
-          <a href="https://www.instagram.com/ridont_1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="footer-icon-chip">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <a href="https://www.instagram.com/ridont_1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
             </svg>
           </a>
 
-          <a href="https://wa.me/qr/2EMGCNN7VPV6G1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="footer-icon-chip">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <a href="https://wa.me/qr/2EMGCNN7VPV6G1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23M8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.13.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.45-.59 1.65-1.16.21-.57.21-1.06.15-1.16-.06-.1-.23-.16-.47-.29-.25-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47z" />
             </svg>
           </a>
 
-          <a href="https://www.facebook.com/share/1Ez2abHntJ/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="footer-icon-chip">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <a href="https://www.facebook.com/share/1Ez2abHntJ/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z" />
             </svg>
           </a>
 
-          <a href="mailto:ntolipov.work@gmail.com" aria-label="Email" title="ntolipov.work@gmail.com" class="footer-icon-chip footer-email-icon" style="color: var(--accent);">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <a href="mailto:ntolipov.work@gmail.com" aria-label="Email" title="ntolipov.work@gmail.com" class="icon-link icon-link-accent">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="4" width="20" height="16" rx="3" />
               <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
             </svg>
           </a>
         </div>
 
-        <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-          <a id="legalPageLink" href="https://drive.google.com/file/d/14VP51Jj712ht4Cb5mi_7Nr6xDlNuCAG8/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" data-i18n="legalHubLink" class="footer-link font-medium">Legal &amp; Policies</a>
-          <span aria-hidden="true" style="opacity: 0.4;">·</span>
-          <a href="mailto:ntolipov.site.help@gmail.com" data-i18n="footerHelp" class="footer-link font-semibold" style="color: var(--accent);">Help</a>
+        <div class="footer-links">
+          <a id="legalPageLink" href="https://drive.google.com/file/d/14VP51Jj712ht4Cb5mi_7Nr6xDlNuCAG8/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" data-i18n="legalHubLink" class="footer-link">Legal &amp; Policies</a>
+          <span aria-hidden="true" class="footer-sep">·</span>
+          <a href="mailto:ntolipov.site.help@gmail.com" data-i18n="footerHelp" class="footer-link footer-link-accent">Help</a>
         </div>
       </div>
 
-      <div>© 2026 Nodirjon Tolipov - Rowan Brook</div>
-    </footer>
-  </div>
+      <div class="footer-copy">&copy; 2026 Nodirjon Tolipov - Rowan Brook</div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
