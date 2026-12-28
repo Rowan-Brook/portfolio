@@ -53,7 +53,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Initiatives",
     initBadge: "Founder · Social Initiative",
     initDesc: "An early-stage non-commercial educational initiative focused on barrier-free applied IT training, psychological resilience, and an ethical self-sustaining support model.",
-    initStatus: "Dedicated Platform · In Progress"
+    initStatus: "Visit Platform"
   },
   ru: {
     legalHubLink: "Правовая информация и политики",
@@ -83,7 +83,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Инициативы",
     initBadge: "Основатель · Социальная инициатива",
     initDesc: "Некоммерческая образовательная инициатива на ранней стадии: бесплатное прикладное IT-обучение, психологическая устойчивость и этичная самоокупаемая модель поддержки.",
-    initStatus: "Отдельная платформа · В работе"
+    initStatus: "Открыть платформу"
   },
   uz: {
     legalHubLink: "Huquqiy ma’lumotlar va siyosatlar",
@@ -113,7 +113,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Tashabbuslar",
     initBadge: "Asoschi · Ijtimoiy tashabbus",
     initDesc: "Dastlabki bosqichdagi notijorat ta’lim tashabbusi: to‘siqsiz amaliy IT ta’limi, psixologik tayanch va axloqiy o‘zini-o‘zi qoplaydigan qo‘llab-quvvatlash modeli.",
-    initStatus: "Alohida platforma · Jarayonda"
+    initStatus: "Platformani ochish"
   },
   es: {
     legalHubLink: "Información legal y políticas",
@@ -143,7 +143,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Iniciativas",
     initBadge: "Fundador · Iniciativa Social",
     initDesc: "Una iniciativa educativa sin fines de lucro en etapa inicial enfocada en formación práctica en TI sin barreras, resiliencia psicológica y un modelo ético autosostenible.",
-    initStatus: "Plataforma propia · En desarrollo"
+    initStatus: "Visitar plataforma"
   },
   fr: {
     legalHubLink: "Mentions légales et politiques",
@@ -173,7 +173,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Initiatives",
     initBadge: "Fondateur · Initiative Sociale",
     initDesc: "Une initiative éducative à but non lucratif en phase de lancement dédiée à la formation IT appliquée sans barrière, au soutien psychologique et à un modèle éthique autonome.",
-    initStatus: "Plateforme dédiée · En cours"
+    initStatus: "Voir la plateforme"
   },
   de: {
     legalHubLink: "Rechtliches & Richtlinien",
@@ -203,7 +203,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Initiativen",
     initBadge: "Gründer · Soziale Initiative",
     initDesc: "Eine gemeinnützige Bildungsinitiative im Aufbau für barrierefreie praxisnahe IT-Ausbildung, psychologische Stärke und ein faires, selbsttragendes Modell.",
-    initStatus: "Eigene Plattform · In Arbeit"
+    initStatus: "Plattform besuchen"
   },
   it: {
     legalHubLink: "Note legali e policy",
@@ -233,7 +233,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Iniziative",
     initBadge: "Fondatore · Iniziativa Sociale",
     initDesc: "Un'iniziativa educativa non profit in fase iniziale dedicata alla formazione IT pratica senza barriere, alla resilienza psicologica e a un modello etico autosufficiente.",
-    initStatus: "Piattaforma dedicata · In corso"
+    initStatus: "Visita piattaforma"
   },
   zh: {
     legalHubLink: "法律声明与政策",
@@ -263,7 +263,7 @@ const TRANSLATIONS = {
     initSectionTitle: "社会与独立项目",
     initBadge: "发起人 · 社会公益倡议",
     initDesc: "一个处于早期阶段的非营利教育项目，致力于提供零门槛实用 IT 培训、心理支持以及可持续的伦理自循环机制。",
-    initStatus: "独立平台 · 建设中"
+    initStatus: "访问平台"
   },
   ar: {
     legalHubLink: "المعلومات القانونية والسياسات",
@@ -293,7 +293,7 @@ const TRANSLATIONS = {
     initSectionTitle: "المبادرات",
     initBadge: "مؤسس · مبادرة اجتماعية",
     initDesc: "مبادرة تعليمية غير ربحية في مراحلها الأولى تركز على التدريب التقني التطبيقي دون عوائق، والدعم النفسي، ونموذج استدامة أخلاقي.",
-    initStatus: "منصة مستقلة · قيد التطوير"
+    initStatus: "زيارة المنصة"
   },
   tr: {
     legalHubLink: "Yasal Bilgiler ve Politikalar",
@@ -323,7 +323,7 @@ const TRANSLATIONS = {
     initSectionTitle: "Girişimler",
     initBadge: "Kurucu · Sosyal Girişim",
     initDesc: "Erken aşamadaki kâr amacı gütmeyen bir eğitim girişimi: engelsiz uygulamalı BT eğitimi, psikolojik dayanıklılık ve etik, kendi kendini sürdüren destek modeli.",
-    initStatus: "Ayrı platform · Hazırlanıyor"
+    initStatus: "Platformu ziyaret et"
   }
 };
 
