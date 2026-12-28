@@ -34,7 +34,8 @@
         <button
           type="button"
           id="themeToggleBtn"
-          aria-label="Toggle color theme"
+          aria-label="Switch to light theme"
+          aria-pressed="true"
           class="control-btn control-icon-btn"
         >
           <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -42,29 +43,9 @@
           </svg>
           <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41-1.41"/>
           </svg>
         </button>
-
-        <div class="lang-dropdown" id="langDropdownWrap">
-          <button
-            type="button"
-            id="langToggleBtn"
-            aria-haspopup="listbox"
-            aria-expanded="false"
-            aria-label="Select Language"
-            class="control-btn"
-          >
-            <span id="currentLangCode" class="lang-code">EN</span>
-            <svg id="langChevron" class="chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
-            </svg>
-          </button>
-
-          <div id="langPopover" role="listbox" aria-label="Languages" class="dropdown-panel dropdown-hidden">
-            <div id="langMenu" class="lang-menu"></div>
-          </div>
-        </div>
       </div>
     </div>
   </header>
@@ -74,15 +55,15 @@
       <div class="container">
         <div class="hero-inner">
           <h1 class="hero-title">
-            <span data-i18n="heroTitle">Hi, I'm Nodirjon!</span>
+            Hi, I'm Nodirjon!
             <span class="hero-alias">Rowan Brook</span>
           </h1>
 
-          <p data-i18n="heroTagline" class="hero-tagline">
+          <p class="hero-tagline">
             Drawn to the rhythm where order turns into chaos - and finding the quiet logic that brings it back.
           </p>
 
-          <p data-i18n="heroLine1" class="hero-lead">
+          <p class="hero-lead">
             I enjoy looking past the surface of complex systems, ideas, and people - tracing hidden patterns until noise settles into clarity.
           </p>
         </div>
@@ -91,20 +72,20 @@
 
     <section class="section">
       <div class="container">
-        <h2 data-i18n="expSectionTitle" class="section-heading">What I've Been Doing</h2>
+        <h2 class="section-heading">What I've Been Doing</h2>
 
         <article class="entry">
           <div class="entry-top">
             <div>
-              <span data-i18n="expTag" class="tag tag-accent">Operations &amp; Safety</span>
-              <h3 data-i18n="expRoleTitle" class="entry-title">Road Transport Health and Safety Manager</h3>
-              <p data-i18n="expRoleSub" class="entry-sub">Safety &amp; Fleet Department (US Logistics)</p>
+              <span class="tag tag-accent">Operations &amp; Safety</span>
+              <h3 class="entry-title">Road Transport Health and Safety Manager</h3>
+              <p class="entry-sub">Safety &amp; Fleet Department (US Logistics)</p>
             </div>
-            <span data-i18n="expDateRange" class="entry-date">Apr 2026 - Nov 2026</span>
+            <span class="entry-date">Apr 2026 - Nov 2026</span>
           </div>
 
-          <button type="button" id="expDetailsToggle" aria-expanded="false" class="details-toggle">
-            <span id="expDetailsLabel" data-i18n="showDetails">Show details</span>
+          <button type="button" id="expDetailsToggle" aria-expanded="false" aria-controls="expDetailsBody" class="details-toggle">
+            <span id="expDetailsLabel">Show details</span>
             <svg id="expDetailsChevron" class="chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
               <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
             </svg>
@@ -113,9 +94,9 @@
           <div id="expDetailsBody" class="details-body">
             <div class="details-inner">
               <ul class="details-list">
-                <li data-i18n="expBullet1">Oversaw DOT &amp; FMCSA regulatory compliance, driver safety audits, and electronic logging device (ELD) analytics across interstate fleet operations.</li>
-                <li data-i18n="expBullet2">Designed structured risk-mitigation workflows and incident prevention protocols, reducing operational violations and improving fleet reliability.</li>
-                <li data-i18n="expBullet3">Coordinated cross-functional safety reporting and quantitative performance tracking for dispatch and leadership teams.</li>
+                <li>Oversaw DOT &amp; FMCSA regulatory compliance, driver safety audits, and electronic logging device (ELD) analytics across interstate fleet operations.</li>
+                <li>Designed structured risk-mitigation workflows and incident prevention protocols, reducing operational violations and improving fleet reliability.</li>
+                <li>Coordinated cross-functional safety reporting and quantitative performance tracking for dispatch and leadership teams.</li>
               </ul>
             </div>
           </div>
@@ -125,18 +106,18 @@
 
     <section class="section">
       <div class="container">
-        <h2 data-i18n="eduSectionTitle" class="section-heading">Education Path</h2>
+        <h2 class="section-heading">Education Path</h2>
 
         <div class="entry-list">
           <article class="entry">
             <div class="entry-meta-row">
-              <span data-i18n="lyceumBadge" class="tag tag-warm">Academic Lyceum</span>
+              <span class="tag tag-warm">Academic Lyceum</span>
               <span class="entry-location">Tashkent</span>
             </div>
-            <h3 data-i18n="lyceumTitle" class="entry-title">Academic Lyceum of Westminster International University in Tashkent</h3>
-            <p data-i18n="lyceumSub" class="entry-sub">Where the habit of structured thinking, economics, and late-night problem sets officially started.</p>
+            <h3 class="entry-title">Academic Lyceum of Westminster International University in Tashkent</h3>
+            <p class="entry-sub">Where the habit of structured thinking, economics, and late-night problem sets officially started.</p>
             <div class="entry-footer">
-              <span data-i18n="lyceumStep">Foundation · Step 01</span>
+              <span>Foundation · Step 01</span>
               <a href="https://lyceum.wiut.uz/en/" target="_blank" rel="noopener noreferrer" class="inline-link inline-link-warm">
                 <span>ALWIUT</span>
                 <span aria-hidden="true">↗</span>
@@ -146,13 +127,13 @@
 
           <article class="entry">
             <div class="entry-meta-row">
-              <span data-i18n="eduBadge" class="tag tag-secondary">University</span>
+              <span class="tag tag-secondary">University</span>
               <span class="entry-location">Tashkent</span>
             </div>
-            <h3 data-i18n="eduUniTitle" class="entry-title">Westminster International University in Tashkent (WIUT)</h3>
-            <p data-i18n="eduDegree" class="entry-sub">Business Administration &amp; Analytical Systems - turning numbers, markets, and logic into practical decisions.</p>
+            <h3 class="entry-title">Westminster International University in Tashkent (WIUT)</h3>
+            <p class="entry-sub">Business Administration &amp; Analytical Systems - turning numbers, markets, and logic into practical decisions.</p>
             <div class="entry-footer">
-              <span data-i18n="uniStep">Current · Step 02</span>
+              <span>Current · Step 02</span>
               <a href="https://www.wiut.uz/" target="_blank" rel="noopener noreferrer" class="inline-link inline-link-secondary">
                 <span>WIUT</span>
                 <span aria-hidden="true">↗</span>
@@ -165,7 +146,7 @@
 
     <section class="section">
       <div class="container">
-        <h2 data-i18n="initSectionTitle" class="section-heading">Initiatives</h2>
+        <h2 class="section-heading">Initiatives</h2>
 
         <article class="entry">
           <div class="initiative-row">
@@ -174,9 +155,9 @@
               <div>
                 <div class="initiative-title-row">
                   <h3 class="entry-title">Safe Haven</h3>
-                  <span data-i18n="initBadge" class="tag tag-accent">Founder · Social Initiative</span>
+                  <span class="tag tag-accent">Founder · Social Initiative</span>
                 </div>
-                <p data-i18n="initDesc" class="entry-sub">
+                <p class="entry-sub">
                   An early-stage non-commercial educational initiative focused on barrier-free applied IT training, psychological resilience, and an ethical self-sustaining support model.
                 </p>
               </div>
@@ -188,7 +169,7 @@
               rel="noopener noreferrer"
               class="initiative-cta"
             >
-              <span data-i18n="initStatus">Visit Platform</span>
+              <span>Visit Platform</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -240,9 +221,9 @@
         </div>
 
         <div class="footer-links">
-          <a id="legalPageLink" href="https://drive.google.com/file/d/14VP51Jj712ht4Cb5mi_7Nr6xDlNuCAG8/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" data-i18n="legalHubLink" class="footer-link">Legal &amp; Policies</a>
+          <a id="legalPageLink" href="https://drive.google.com/file/d/14VP51Jj712ht4Cb5mi_7Nr6xDlNuCAG8/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="footer-link">Legal &amp; Policies</a>
           <span aria-hidden="true" class="footer-sep">·</span>
-          <a href="mailto:ntolipov.site.help@gmail.com" data-i18n="footerHelp" class="footer-link footer-link-accent">Help</a>
+          <a href="mailto:ntolipov.site.help@gmail.com" class="footer-link footer-link-accent">Help</a>
         </div>
       </div>
 
