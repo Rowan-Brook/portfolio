@@ -263,6 +263,14 @@ button:focus-visible {
   gap: 1.5rem;
 }
 
+.header-inner-centered {
+  justify-content: center;
+}
+
+.header-inner-start {
+  justify-content: flex-start;
+}
+
 .brand-link {
   display: inline-flex;
   align-items: center;
@@ -393,6 +401,14 @@ button:focus-visible {
   padding-inline: 1.35rem;
   border-bottom: 1px solid var(--border);
   flex-shrink: 0;
+}
+
+.nav-drawer-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
 }
 
 .drawer-close {
@@ -1497,6 +1513,10 @@ button:focus-visible {
 
 /* Responsive */
 @media (max-width: 960px) {
+  .header-inner-centered {
+    justify-content: flex-end;
+  }
+
   .desktop-nav {
     display: none;
   }
