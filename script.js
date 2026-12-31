@@ -1,37 +1,4 @@
 (function () {
-  function updateDate() {
-    const now = new Date();
-    let shortDate = "";
-    let fullDate = "";
-    try {
-      shortDate = new Intl.DateTimeFormat("en-US", {
-        weekday: "short",
-        month: "short",
-        day: "numeric"
-      }).format(now);
-      fullDate = new Intl.DateTimeFormat("en-US", {
-        weekday: "long",
-        month: "long",
-        day: "numeric"
-      }).format(now);
-    } catch (_) {}
-
-    const liveDateEl = document.getElementById("liveDate");
-    if (liveDateEl && shortDate) {
-      liveDateEl.textContent = shortDate;
-    }
-
-    const drawerDateEl = document.getElementById("drawerDate");
-    if (drawerDateEl && fullDate) {
-      drawerDateEl.textContent = fullDate;
-    }
-
-    const footerYearEl = document.getElementById("footerYear");
-    if (footerYearEl) {
-      footerYearEl.textContent = String(now.getFullYear());
-    }
-  }
-
   function initScrollReveal() {
     const targets = Array.from(document.querySelectorAll("[data-reveal]"));
     if (targets.length === 0) return;
@@ -201,7 +168,6 @@
   }
 
   function initPage() {
-    updateDate();
     initScrollReveal();
     initExperienceToggle();
     initDrawer();
