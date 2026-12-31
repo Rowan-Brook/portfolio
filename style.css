@@ -13,13 +13,13 @@
   --text-secondary: #424952;
   --text-muted: #66707C;
 
-  /* Fresh vibrant mint-emerald primary */
-  --accent: #0A845C;
-  --accent-hover: #086C4B;
-  --accent-soft: #E6F9F2;
-  --accent-border: #B3ECD8;
+  /* Calm botanical emerald primary */
+  --accent: #23735A;
+  --accent-hover: #1B5B47;
+  --accent-soft: #EBF4F0;
+  --accent-border: #C2DDD2;
 
-  /* Bright warm amber accent */
+  /* Warm amber accent */
   --warm: #C45B12;
   --warm-hover: #A64B0C;
   --warm-soft: #FFF2E6;
@@ -33,45 +33,45 @@
   --secondary: #2F5BD3;
   --secondary-soft: #EEF3FE;
 
-  /* Airy luminous mint -> ice-aqua -> crisp white hero gradient */
-  --hero-bg-gradient: linear-gradient(135deg, #E2FBF2 0%, #E7F6FF 54%, #F7FFFC 100%);
-  --hero-glow: radial-gradient(circle at 82% 50%, rgba(16, 185, 129, 0.14) 0%, rgba(6, 182, 212, 0.08) 42%, transparent 72%);
-  --hero-border: #C2EBDC;
+  /* Soft airy sage -> pale mist-blue -> crisp white hero gradient */
+  --hero-bg-gradient: linear-gradient(135deg, #EEF6F3 0%, #EFF5F8 55%, #F8FAF9 100%);
+  --hero-glow: radial-gradient(circle at 86% 24%, rgba(35, 115, 90, 0.08) 0%, rgba(56, 128, 145, 0.05) 42%, transparent 72%);
+  --hero-border: #DCE5E1;
   --hero-text: #111827;
   --hero-text-muted: #374151;
-  --hero-eyebrow: #087A54;
+  --hero-eyebrow: #23735A;
   --hero-sublead: #4B5563;
-  --hero-highlight: #C45B12;
-  --hero-shape: rgba(14, 159, 110, 0.075);
+  --hero-highlight: #B85612;
+  --hero-shape: rgba(35, 115, 90, 0.065);
   --hero-toc-bg: rgba(255, 255, 255, 0.78);
-  --hero-toc-border: rgba(10, 132, 92, 0.2);
-  --hero-toc-text: #0B6B4B;
+  --hero-toc-border: rgba(35, 115, 90, 0.2);
+  --hero-toc-text: #1F634E;
 
-  /* Crisp clearly visible orbital black-hole / horizon emblem (light mode) */
-  --emblem-halo: rgba(16, 185, 129, 0.09);
-  --emblem-core-inner: rgba(15, 23, 42, 0.16);
-  --emblem-core: rgba(14, 116, 144, 0.12);
-  --emblem-core-edge: rgba(16, 185, 129, 0.16);
-  --emblem-line: #0891B2;
-  --emblem-accent: #059669;
-  --emblem-glow: drop-shadow(0 0 12px rgba(16, 185, 129, 0.2));
+  /* Refined understated orbital horizon emblem (light mode) */
+  --emblem-halo: rgba(35, 115, 90, 0.055);
+  --emblem-core-inner: rgba(15, 23, 42, 0.1);
+  --emblem-core: rgba(45, 108, 122, 0.07);
+  --emblem-core-edge: rgba(35, 115, 90, 0.1);
+  --emblem-line: #3D8090;
+  --emblem-accent: #2E7D63;
+  --emblem-glow: none;
 
-  /* Safe Haven showcase card (fresh soft sky-aqua -> mint gradient in light mode) */
-  --sh-bg-gradient: linear-gradient(135deg, #E2F4FB 0%, #E7FBF3 100%);
-  --sh-border: #B8DFEA;
+  /* Safe Haven showcase card (soft sky-slate -> muted sage gradient in light mode) */
+  --sh-bg-gradient: linear-gradient(135deg, #ECF3F6 0%, #EDF5F2 100%);
+  --sh-border: #CEE0E5;
   --sh-text: #0F2F3A;
   --sh-text-muted: #335460;
   --sh-domain: #3E606D;
   --sh-chip-bg: rgba(255, 255, 255, 0.78);
-  --sh-chip-border: rgba(8, 145, 178, 0.2);
-  --sh-chip-text: #0E4A5C;
-  --sh-shape: rgba(6, 182, 212, 0.09);
-  --sh-shape-warm: rgba(16, 185, 129, 0.11);
+  --sh-chip-border: rgba(61, 128, 144, 0.22);
+  --sh-chip-text: #1A4E5E;
+  --sh-shape: rgba(61, 128, 144, 0.075);
+  --sh-shape-warm: rgba(35, 115, 90, 0.08);
   --sh-medallion-bg: rgba(255, 255, 255, 0.78);
-  --sh-medallion-border: rgba(8, 145, 178, 0.28);
-  --sh-medallion-ring: rgba(16, 185, 129, 0.45);
-  --sh-mark-color: #0B7A8F;
-  --sh-pill-bg: linear-gradient(135deg, #0891B2 0%, #0A8F63 100%);
+  --sh-medallion-border: rgba(61, 128, 144, 0.26);
+  --sh-medallion-ring: rgba(35, 115, 90, 0.34);
+  --sh-mark-color: #23735A;
+  --sh-pill-bg: linear-gradient(135deg, #2D7585 0%, #23735A 100%);
   --sh-pill-text: #FFFFFF;
   --sh-shadow: 0 18px 40px -18px rgba(15, 23, 42, 0.12), 0 4px 12px rgba(15, 23, 42, 0.04);
   --sh-shadow-hover: 0 24px 48px -18px rgba(15, 23, 42, 0.18), 0 8px 18px rgba(15, 23, 42, 0.06);
@@ -81,12 +81,12 @@
   --btn-text: #FFFFFF;
   --backdrop: rgba(15, 23, 42, 0.42);
 
-  /* Clean neutral shadows (zero green tint) */
+  /* Clean neutral shadows */
   --shadow-sm: 0 4px 14px -4px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
   --shadow-card: 0 14px 32px -12px rgba(15, 23, 42, 0.1), 0 3px 10px rgba(15, 23, 42, 0.04);
   --shadow-card-lift: 0 24px 48px -14px rgba(15, 23, 42, 0.16), 0 8px 18px rgba(15, 23, 42, 0.06);
-  --shadow-hero: 0 20px 46px -20px rgba(14, 159, 110, 0.18), 0 6px 16px -6px rgba(15, 23, 42, 0.06);
-  --shadow-warm: 0 10px 24px -8px rgba(196, 91, 18, 0.38);
+  --shadow-hero: 0 18px 42px -22px rgba(15, 23, 42, 0.14), 0 6px 16px -6px rgba(15, 23, 42, 0.05);
+  --shadow-warm: 0 10px 24px -8px rgba(196, 91, 18, 0.34);
 
   --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -103,75 +103,75 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* Pure cosmic obsidian-midnight (zero green film) */
+    /* Pure cosmic obsidian-midnight */
     --bg: #0A0D12;
     --bg-surface: rgba(18, 22, 30, 0.9);
     --bg-subtle: #0F131A;
-    --header-bg: rgba(10, 13, 18, 0.82);
+    --header-bg: rgba(10, 13, 18, 0.84);
     --band-bg: rgba(14, 18, 25, 0.56);
     --text: #F4F6F9;
     --text-secondary: #C5CBD4;
     --text-muted: #8C96A5;
 
-    /* Luminous mint-emerald primary matching reference palette */
-    --accent: #2EE5A8;
-    --accent-hover: #5CF0BE;
-    --accent-soft: rgba(46, 229, 168, 0.14);
-    --accent-border: rgba(46, 229, 168, 0.34);
+    /* Refined, muted sea-emerald primary (non-neon) */
+    --accent: #59B596;
+    --accent-hover: #76C7AC;
+    --accent-soft: rgba(89, 181, 150, 0.12);
+    --accent-border: rgba(89, 181, 150, 0.26);
 
-    --warm: #F2A34A;
-    --warm-hover: #F6B76E;
-    --warm-soft: rgba(242, 163, 74, 0.15);
-    --warm-border: rgba(242, 163, 74, 0.34);
+    --warm: #E5A053;
+    --warm-hover: #EDB472;
+    --warm-soft: rgba(229, 160, 83, 0.14);
+    --warm-border: rgba(229, 160, 83, 0.3);
 
-    --gold: #F5CC6E;
+    --gold: #ECC670;
     --gold-text: #0F131A;
 
     --secondary: #8EA8F8;
-    --secondary-soft: rgba(142, 168, 248, 0.15);
+    --secondary-soft: rgba(142, 168, 248, 0.14);
 
-    /* Deep cosmic midnight hero with subtle aqua-mint aurora */
-    --hero-bg-gradient: linear-gradient(140deg, #101622 0%, #0D1420 56%, #0F2022 100%);
-    --hero-glow: radial-gradient(circle at 82% 50%, rgba(46, 229, 168, 0.14) 0%, rgba(34, 211, 238, 0.08) 40%, transparent 72%);
-    --hero-border: rgba(46, 229, 168, 0.22);
+    /* Deep cosmic midnight hero with quiet slate-emerald aurora */
+    --hero-bg-gradient: linear-gradient(145deg, #11161F 0%, #0E151E 58%, #101C1D 100%);
+    --hero-glow: radial-gradient(circle at 86% 24%, rgba(89, 181, 150, 0.1) 0%, rgba(104, 178, 190, 0.05) 42%, transparent 72%);
+    --hero-border: rgba(255, 255, 255, 0.1);
     --hero-text: #F5F7FA;
     --hero-text-muted: rgba(244, 246, 249, 0.86);
-    --hero-eyebrow: #2EE5A8;
-    --hero-sublead: rgba(215, 222, 232, 0.78);
-    --hero-highlight: #F5CC6E;
-    --hero-shape: rgba(56, 189, 248, 0.075);
-    --hero-toc-bg: rgba(255, 255, 255, 0.09);
-    --hero-toc-border: rgba(255, 255, 255, 0.18);
+    --hero-eyebrow: #59B596;
+    --hero-sublead: rgba(215, 222, 232, 0.74);
+    --hero-highlight: #ECC670;
+    --hero-shape: rgba(104, 178, 190, 0.065);
+    --hero-toc-bg: rgba(255, 255, 255, 0.08);
+    --hero-toc-border: rgba(255, 255, 255, 0.16);
     --hero-toc-text: #FFFFFF;
 
-    /* Luminous cosmic event-horizon emblem (dark mode) */
-    --emblem-halo: rgba(34, 211, 238, 0.08);
-    --emblem-core-inner: rgba(2, 4, 8, 0.92);
-    --emblem-core: rgba(5, 9, 15, 0.82);
-    --emblem-core-edge: rgba(46, 229, 168, 0.2);
-    --emblem-line: #38E8F5;
-    --emblem-accent: #2EE5A8;
-    --emblem-glow: drop-shadow(0 0 14px rgba(46, 229, 168, 0.28));
+    /* Quiet cosmic orbital horizon emblem (dark mode) */
+    --emblem-halo: rgba(104, 178, 190, 0.045);
+    --emblem-core-inner: rgba(2, 4, 8, 0.85);
+    --emblem-core: rgba(5, 9, 15, 0.68);
+    --emblem-core-edge: rgba(89, 181, 150, 0.14);
+    --emblem-line: #68B2BE;
+    --emblem-accent: #59B596;
+    --emblem-glow: drop-shadow(0 0 8px rgba(89, 181, 150, 0.12));
 
     /* Deep ocean-slate Safe Haven showcase in dark mode */
-    --sh-bg-gradient: linear-gradient(140deg, #0E1F2C 0%, #0C1824 58%, #0E2327 100%);
-    --sh-border: rgba(56, 232, 245, 0.2);
+    --sh-bg-gradient: linear-gradient(140deg, #0E1D28 0%, #0C1722 58%, #0E2023 100%);
+    --sh-border: rgba(255, 255, 255, 0.1);
     --sh-text: #FFFFFF;
-    --sh-text-muted: rgba(240, 244, 248, 0.84);
-    --sh-domain: rgba(215, 224, 234, 0.74);
-    --sh-chip-bg: rgba(255, 255, 255, 0.09);
-    --sh-chip-border: rgba(255, 255, 255, 0.18);
-    --sh-chip-text: rgba(245, 248, 252, 0.92);
-    --sh-shape: rgba(56, 232, 245, 0.08);
-    --sh-shape-warm: rgba(46, 229, 168, 0.1);
-    --sh-medallion-bg: rgba(255, 255, 255, 0.06);
-    --sh-medallion-border: rgba(46, 229, 168, 0.36);
-    --sh-medallion-ring: rgba(56, 232, 245, 0.34);
-    --sh-mark-color: #2EE5A8;
-    --sh-pill-bg: linear-gradient(135deg, #2EE5A8 0%, #38E8F5 100%);
+    --sh-text-muted: rgba(240, 244, 248, 0.82);
+    --sh-domain: rgba(215, 224, 234, 0.7);
+    --sh-chip-bg: rgba(255, 255, 255, 0.08);
+    --sh-chip-border: rgba(255, 255, 255, 0.15);
+    --sh-chip-text: rgba(245, 248, 252, 0.9);
+    --sh-shape: rgba(104, 178, 190, 0.065);
+    --sh-shape-warm: rgba(89, 181, 150, 0.075);
+    --sh-medallion-bg: rgba(255, 255, 255, 0.05);
+    --sh-medallion-border: rgba(89, 181, 150, 0.28);
+    --sh-medallion-ring: rgba(104, 178, 190, 0.26);
+    --sh-mark-color: #59B596;
+    --sh-pill-bg: linear-gradient(135deg, #4EA488 0%, #589EA8 100%);
     --sh-pill-text: #0A0D12;
-    --sh-shadow: 0 24px 52px -20px rgba(0, 0, 0, 0.65);
-    --sh-shadow-hover: 0 30px 60px -20px rgba(0, 0, 0, 0.78);
+    --sh-shadow: 0 24px 52px -20px rgba(0, 0, 0, 0.62);
+    --sh-shadow-hover: 0 30px 60px -20px rgba(0, 0, 0, 0.74);
 
     --border: #222933;
     --border-strong: #323C4A;
@@ -181,8 +181,8 @@
     --shadow-sm: 0 4px 16px -4px rgba(0, 0, 0, 0.45), 0 1px 4px rgba(0, 0, 0, 0.32);
     --shadow-card: 0 16px 36px -12px rgba(0, 0, 0, 0.58), 0 3px 10px rgba(0, 0, 0, 0.34);
     --shadow-card-lift: 0 26px 52px -12px rgba(0, 0, 0, 0.7), 0 8px 18px rgba(0, 0, 0, 0.44);
-    --shadow-hero: 0 26px 56px -18px rgba(0, 0, 0, 0.66), 0 8px 18px -6px rgba(0, 0, 0, 0.36);
-    --shadow-warm: 0 10px 26px -8px rgba(0, 0, 0, 0.55);
+    --shadow-hero: 0 24px 54px -20px rgba(0, 0, 0, 0.64), 0 8px 18px -6px rgba(0, 0, 0, 0.36);
+    --shadow-warm: 0 10px 26px -8px rgba(0, 0, 0, 0.52);
   }
 }
 
@@ -300,23 +300,23 @@ main {
     pointer-events: none;
     overflow: hidden;
     background-image:
-      radial-gradient(1.5px 1.5px at 8% 14%, rgba(244, 246, 249, 0.42) 50%, transparent 100%),
-      radial-gradient(1px 1px at 22% 38%, rgba(46, 229, 168, 0.38) 50%, transparent 100%),
-      radial-gradient(1.2px 1.2px at 36% 11%, rgba(244, 246, 249, 0.3) 50%, transparent 100%),
-      radial-gradient(1px 1px at 49% 29%, rgba(142, 168, 248, 0.38) 50%, transparent 100%),
-      radial-gradient(1.5px 1.5px at 67% 17%, rgba(56, 232, 245, 0.34) 50%, transparent 100%),
-      radial-gradient(1px 1px at 81% 9%, rgba(245, 204, 110, 0.38) 50%, transparent 100%),
-      radial-gradient(1.4px 1.4px at 92% 31%, rgba(244, 246, 249, 0.36) 50%, transparent 100%),
-      radial-gradient(1px 1px at 13% 62%, rgba(142, 168, 248, 0.34) 50%, transparent 100%),
-      radial-gradient(1.4px 1.4px at 28% 76%, rgba(244, 246, 249, 0.28) 50%, transparent 100%),
-      radial-gradient(1px 1px at 56% 68%, rgba(46, 229, 168, 0.3) 50%, transparent 100%),
-      radial-gradient(1.3px 1.3px at 74% 58%, rgba(244, 246, 249, 0.32) 50%, transparent 100%),
-      radial-gradient(1px 1px at 88% 74%, rgba(56, 232, 245, 0.34) 50%, transparent 100%),
-      radial-gradient(1.2px 1.2px at 18% 91%, rgba(244, 246, 249, 0.3) 50%, transparent 100%),
-      radial-gradient(1px 1px at 44% 89%, rgba(245, 204, 110, 0.28) 50%, transparent 100%),
-      radial-gradient(1.4px 1.4px at 94% 92%, rgba(244, 246, 249, 0.34) 50%, transparent 100%),
-      radial-gradient(58% 48% at 82% 8%, rgba(56, 232, 245, 0.055) 0%, transparent 70%),
-      radial-gradient(48% 44% at 14% 78%, rgba(142, 168, 248, 0.055) 0%, transparent 70%);
+      radial-gradient(1.5px 1.5px at 8% 14%, rgba(244, 246, 249, 0.34) 50%, transparent 100%),
+      radial-gradient(1px 1px at 22% 38%, rgba(89, 181, 150, 0.24) 50%, transparent 100%),
+      radial-gradient(1.2px 1.2px at 36% 11%, rgba(244, 246, 249, 0.24) 50%, transparent 100%),
+      radial-gradient(1px 1px at 49% 29%, rgba(142, 168, 248, 0.26) 50%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 67% 17%, rgba(104, 178, 190, 0.22) 50%, transparent 100%),
+      radial-gradient(1px 1px at 81% 9%, rgba(236, 198, 112, 0.28) 50%, transparent 100%),
+      radial-gradient(1.4px 1.4px at 92% 31%, rgba(244, 246, 249, 0.28) 50%, transparent 100%),
+      radial-gradient(1px 1px at 13% 62%, rgba(142, 168, 248, 0.24) 50%, transparent 100%),
+      radial-gradient(1.4px 1.4px at 28% 76%, rgba(244, 246, 249, 0.22) 50%, transparent 100%),
+      radial-gradient(1px 1px at 56% 68%, rgba(89, 181, 150, 0.2) 50%, transparent 100%),
+      radial-gradient(1.3px 1.3px at 74% 58%, rgba(244, 246, 249, 0.24) 50%, transparent 100%),
+      radial-gradient(1px 1px at 88% 74%, rgba(104, 178, 190, 0.22) 50%, transparent 100%),
+      radial-gradient(1.2px 1.2px at 18% 91%, rgba(244, 246, 249, 0.22) 50%, transparent 100%),
+      radial-gradient(1px 1px at 44% 89%, rgba(236, 198, 112, 0.2) 50%, transparent 100%),
+      radial-gradient(1.4px 1.4px at 94% 92%, rgba(244, 246, 249, 0.26) 50%, transparent 100%),
+      radial-gradient(58% 48% at 82% 8%, rgba(104, 178, 190, 0.04) 0%, transparent 70%),
+      radial-gradient(48% 44% at 14% 78%, rgba(142, 168, 248, 0.04) 0%, transparent 70%);
   }
 
   .spark-star {
@@ -327,58 +327,58 @@ main {
   }
 
   .spark-star.is-gold {
-    color: rgba(245, 204, 110, 0.9);
-    filter: drop-shadow(0 0 6px rgba(245, 204, 110, 0.26));
+    color: rgba(236, 198, 112, 0.72);
+    filter: drop-shadow(0 0 4px rgba(236, 198, 112, 0.18));
   }
 
   .spark-star.is-mist {
-    color: rgba(235, 244, 250, 0.88);
+    color: rgba(235, 240, 246, 0.72);
     animation-name: starTwinkleSoft;
-    filter: drop-shadow(0 0 5px rgba(235, 244, 250, 0.2));
+    filter: drop-shadow(0 0 4px rgba(235, 240, 246, 0.14));
   }
 
   .spark-star.is-indigo {
-    color: rgba(56, 232, 245, 0.82);
-    filter: drop-shadow(0 0 6px rgba(56, 232, 245, 0.24));
+    color: rgba(104, 178, 190, 0.62);
+    filter: drop-shadow(0 0 4px rgba(104, 178, 190, 0.16));
   }
 
-  .spark-star.s1 { width: 15px; height: 15px; top: 12%; left: 4.5%; animation-duration: 7.4s; animation-delay: -1.2s; }
-  .spark-star.s2 { width: 10px; height: 10px; top: 26%; left: 9%; animation-duration: 9.2s; animation-delay: -3.5s; }
-  .spark-star.s3 { width: 12px; height: 12px; top: 16%; right: 6%; animation-duration: 8.6s; animation-delay: -2.1s; }
-  .spark-star.s4 { width: 9px; height: 9px; top: 39%; right: 4%; animation-duration: 10.4s; animation-delay: -5.4s; }
-  .spark-star.s5 { width: 14px; height: 14px; top: 54%; left: 3.5%; animation-duration: 8.1s; animation-delay: -4.2s; }
-  .spark-star.s6 { width: 11px; height: 11px; top: 64%; right: 7.5%; animation-duration: 9.8s; animation-delay: -1.8s; }
-  .spark-star.s7 { width: 10px; height: 10px; top: 79%; left: 8%; animation-duration: 11.2s; animation-delay: -6.1s; }
-  .spark-star.s8 { width: 16px; height: 16px; top: 86%; right: 5.5%; animation-duration: 7.6s; animation-delay: -0.6s; }
-  .spark-star.s9 { width: 11px; height: 11px; top: 44%; left: 92%; animation-duration: 9.4s; animation-delay: -3.1s; }
-  .spark-star.s10 { width: 9px; height: 9px; top: 92%; left: 38%; animation-duration: 10.6s; animation-delay: -4.8s; }
+  .spark-star.s1 { width: 14px; height: 14px; top: 12%; left: 4.5%; animation-duration: 7.4s; animation-delay: -1.2s; }
+  .spark-star.s2 { width: 9px; height: 9px; top: 26%; left: 9%; animation-duration: 9.2s; animation-delay: -3.5s; }
+  .spark-star.s3 { width: 11px; height: 11px; top: 16%; right: 6%; animation-duration: 8.6s; animation-delay: -2.1s; }
+  .spark-star.s4 { width: 8px; height: 8px; top: 39%; right: 4%; animation-duration: 10.4s; animation-delay: -5.4s; }
+  .spark-star.s5 { width: 13px; height: 13px; top: 54%; left: 3.5%; animation-duration: 8.1s; animation-delay: -4.2s; }
+  .spark-star.s6 { width: 10px; height: 10px; top: 64%; right: 7.5%; animation-duration: 9.8s; animation-delay: -1.8s; }
+  .spark-star.s7 { width: 9px; height: 9px; top: 79%; left: 8%; animation-duration: 11.2s; animation-delay: -6.1s; }
+  .spark-star.s8 { width: 14px; height: 14px; top: 86%; right: 5.5%; animation-duration: 7.6s; animation-delay: -0.6s; }
+  .spark-star.s9 { width: 10px; height: 10px; top: 44%; left: 92%; animation-duration: 9.4s; animation-delay: -3.1s; }
+  .spark-star.s10 { width: 8px; height: 8px; top: 92%; left: 38%; animation-duration: 10.6s; animation-delay: -4.8s; }
 
   .hero-spark {
     display: block;
     position: absolute;
     pointer-events: none;
     z-index: 2;
-    fill: rgba(46, 229, 168, 0.85);
-    filter: drop-shadow(0 0 8px rgba(46, 229, 168, 0.35));
+    fill: rgba(89, 181, 150, 0.56);
+    filter: drop-shadow(0 0 4px rgba(89, 181, 150, 0.18));
     animation: starTwinkle 7.2s ease-in-out infinite;
   }
 
   .hero-spark.is-one {
-    width: 14px;
-    height: 14px;
-    top: 18%;
-    right: 34%;
+    width: 12px;
+    height: 12px;
+    top: 16%;
+    right: 22%;
     animation-duration: 6.8s;
     animation-delay: -1.4s;
   }
 
   .hero-spark.is-two {
-    width: 10px;
-    height: 10px;
-    bottom: 22%;
-    right: 41%;
-    fill: rgba(56, 232, 245, 0.82);
-    filter: drop-shadow(0 0 6px rgba(56, 232, 245, 0.3));
+    width: 9px;
+    height: 9px;
+    top: 30%;
+    right: 11%;
+    fill: rgba(104, 178, 190, 0.52);
+    filter: drop-shadow(0 0 4px rgba(104, 178, 190, 0.14));
     animation-name: starTwinkleSoft;
     animation-duration: 8.9s;
     animation-delay: -3.9s;
@@ -463,6 +463,14 @@ button:focus-visible {
 
 .header-inner-start {
   justify-content: flex-start;
+}
+
+.header-inner-end {
+  justify-content: flex-end;
+}
+
+.site-header-mobile-only {
+  display: none;
 }
 
 .brand-link {
@@ -667,6 +675,21 @@ button:focus-visible {
   color: var(--accent);
 }
 
+.nav-group a.drawer-ext-link {
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.nav-group a.drawer-ext-link svg {
+  color: var(--text-muted);
+  transition: transform var(--transition), color var(--transition);
+}
+
+.nav-group a.drawer-ext-link:hover svg {
+  color: var(--accent);
+  transform: translate(2px, -2px);
+}
+
 .nav-drawer-footer {
   padding: 1.1rem 1.35rem;
   border-top: 1px solid var(--border);
@@ -675,14 +698,25 @@ button:focus-visible {
 }
 
 .drawer-footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--accent);
+  transition: color var(--transition);
+}
+
+.drawer-footer-link svg {
+  transition: transform var(--transition);
 }
 
 .drawer-footer-link:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  color: var(--accent-hover);
+}
+
+.drawer-footer-link:hover svg {
+  transform: translateY(2px);
 }
 
 /* Shared Button (used on Safe Haven showcase link) */
@@ -741,7 +775,7 @@ button:focus-visible {
 
 /* Calm Personal Hero Card with Subtle Orbital Horizon Emblem */
 .hero-wrap {
-  padding: clamp(1rem, 2.6vw, 1.85rem) 0 clamp(2rem, 4vw, 3rem);
+  padding: clamp(1.75rem, 4.2vw, 3.25rem) 0 clamp(2rem, 4vw, 3rem);
 }
 
 .hero-card {
@@ -751,17 +785,17 @@ button:focus-visible {
   background: var(--hero-glow), var(--hero-bg-gradient);
   border: 1px solid var(--hero-border);
   color: var(--hero-text);
-  padding: clamp(2.5rem, 6vw, 4.75rem) clamp(1.6rem, 5vw, 4.25rem);
+  padding: clamp(2.6rem, 5.5vw, 4.25rem) clamp(1.65rem, 5vw, 4.1rem);
   box-shadow: var(--shadow-hero);
 }
 
 .hero-bg-emblem {
   position: absolute;
-  right: -54px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: clamp(270px, 39vw, 430px);
-  height: clamp(270px, 39vw, 430px);
+  right: -68px;
+  top: -54px;
+  width: clamp(250px, 34vw, 390px);
+  height: clamp(250px, 34vw, 390px);
+  opacity: 0.62;
   pointer-events: none;
   z-index: 1;
 }
@@ -775,18 +809,18 @@ button:focus-visible {
 
 .poster-orbit {
   transform-origin: 180px 180px;
-  animation: slowOrbit 28s linear infinite;
+  animation: slowOrbit 36s linear infinite;
 }
 
 .poster-orbit-reverse {
   transform-origin: 180px 180px;
-  animation: slowOrbitReverse 38s linear infinite;
+  animation: slowOrbitReverse 46s linear infinite;
 }
 
 .hero-copy {
   position: relative;
   z-index: 2;
-  max-width: 36rem;
+  max-width: 37rem;
 }
 
 .hero-eyebrow {
@@ -801,12 +835,12 @@ button:focus-visible {
 
 .hero-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.25rem, 4.8vw, 3.65rem);
+  font-size: clamp(2.25rem, 4.8vw, 3.6rem);
   font-weight: 700;
-  line-height: 1.09;
-  letter-spacing: -0.02em;
+  line-height: 1.08;
+  letter-spacing: -0.022em;
   color: var(--hero-text);
-  margin-bottom: 1.25rem;
+  margin-bottom: 0;
 }
 
 .hero-highlight {
@@ -815,17 +849,85 @@ button:focus-visible {
   font-weight: 600;
 }
 
+.hero-rule {
+  width: 40px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--hero-highlight);
+  opacity: 0.6;
+  margin: 1.35rem 0 1.3rem;
+}
+
 .hero-lead {
-  font-size: clamp(1.02rem, 1.45vw, 1.14rem);
-  line-height: 1.66;
+  font-size: clamp(1.03rem, 1.45vw, 1.15rem);
+  line-height: 1.64;
   color: var(--hero-text-muted);
-  margin-bottom: 1rem;
+  margin-bottom: 0.9rem;
 }
 
 .hero-sublead {
   font-size: 0.97rem;
-  line-height: 1.68;
+  line-height: 1.66;
   color: var(--hero-sublead);
+}
+
+.hero-footer-row {
+  margin-top: 1.85rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--hero-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.25rem;
+}
+
+.hero-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--accent);
+  transition: color var(--transition), gap var(--transition);
+}
+
+.hero-contact-link svg {
+  transition: transform var(--transition);
+}
+
+.hero-contact-link:hover {
+  color: var(--accent-hover);
+}
+
+.hero-contact-link:hover svg {
+  transform: translateX(3px);
+}
+
+.hero-footer-divider {
+  width: 1px;
+  height: 16px;
+  background-color: var(--border-strong);
+  opacity: 0.65;
+}
+
+.hero-social-bare {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.05rem;
+}
+
+.icon-link-bare {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  color: var(--hero-sublead);
+  transition: color var(--transition), transform var(--transition);
+}
+
+.icon-link-bare:hover {
+  color: var(--hero-text);
+  transform: translateY(-1.5px);
 }
 
 /* Quick Snapshot Strip */
@@ -976,7 +1078,7 @@ button:focus-visible {
   font-weight: 700;
   line-height: 1.24;
   color: var(--text);
-  margin-top: 0.75rem;
+  margin-top: 0;
 }
 
 .exp-org {
@@ -1427,27 +1529,20 @@ button:focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.75rem 1.35rem;
 }
 
 .icon-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  border: 1px solid var(--border);
-  background-color: var(--bg-surface);
+  padding: 0.35rem;
   color: var(--text-secondary);
-  box-shadow: var(--shadow-sm);
-  transition: border-color var(--transition), color var(--transition), background-color var(--transition), transform var(--transition);
+  transition: color var(--transition), transform var(--transition);
 }
 
 .icon-link:hover {
-  border-color: var(--accent);
   color: var(--accent);
-  background-color: var(--accent-soft);
   transform: translateY(-2px);
 }
 
@@ -1705,6 +1800,10 @@ button:focus-visible {
 
 /* Responsive */
 @media (max-width: 960px) {
+  .site-header-mobile-only {
+    display: block;
+  }
+
   .header-inner-centered {
     justify-content: flex-end;
   }
@@ -1743,35 +1842,32 @@ button:focus-visible {
     --header-height: 64px;
   }
 
+  .hero-wrap {
+    padding-top: 1.15rem;
+  }
+
   .snapshot-strip,
   .edu-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
 
-  .hero-wrap .hero-card {
-    padding-bottom: 15.2rem;
-  }
-
   .hero-bg-emblem {
-    left: 50%;
-    right: auto;
-    bottom: 10px;
-    top: auto;
-    transform: translateX(-50%);
-    width: 212px;
-    height: 212px;
-    opacity: 0.96;
+    right: -76px;
+    top: -66px;
+    width: 224px;
+    height: 224px;
+    opacity: 0.34;
   }
 
   .hero-spark.is-one {
-    top: 9%;
-    right: 7%;
+    top: 10%;
+    right: 8%;
   }
 
   .hero-spark.is-two {
-    top: 17%;
-    right: 15%;
+    top: 22%;
+    right: 16%;
     bottom: auto;
   }
 }
@@ -1780,12 +1876,22 @@ button:focus-visible {
   .hero-card,
   .showcase-card,
   .legal-hero-card {
-    padding: 2.15rem 1.4rem 2.3rem;
+    padding: 2.15rem 1.45rem 2.15rem;
     border-radius: 22px;
   }
 
   .hero-title {
-    font-size: clamp(2.05rem, 8.8vw, 2.75rem);
+    font-size: clamp(2.05rem, 8.6vw, 2.7rem);
+  }
+
+  .hero-rule {
+    margin: 1.15rem 0 1.1rem;
+  }
+
+  .hero-footer-row {
+    margin-top: 1.5rem;
+    padding-top: 1.1rem;
+    gap: 0.85rem 1rem;
   }
 
   .showcase-content .btn {
@@ -1807,9 +1913,8 @@ button:focus-visible {
     align-items: flex-start;
   }
 
-  .icon-link {
-    width: 44px;
-    height: 44px;
+  .social-row {
+    gap: 0.85rem 1.4rem;
   }
 }
 
