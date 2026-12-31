@@ -1,88 +1,92 @@
-/* Rowan Brook - Portfolio (Calm Personal Pine-Amber System) */
+/* Rowan Brook - Portfolio (Crisp Neutral + Luminous Mint-Aqua System) */
 
 :root {
   color-scheme: light dark;
 
-  /* System-driven warm cream, deep pine-emerald & amber-copper palette */
-  --bg: #F6F3EE;
+  /* Clean neutral daylight surfaces (zero green cast) */
+  --bg: #FBFBF9;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #EDE8E0;
-  --header-bg: rgba(246, 243, 238, 0.88);
-  --text: #16211E;
-  --text-secondary: #3E4C47;
-  --text-muted: #5C6B65;
+  --bg-subtle: #F3F4F6;
+  --band-bg: #F3F4F6;
+  --header-bg: rgba(251, 251, 249, 0.88);
+  --text: #14171A;
+  --text-secondary: #424952;
+  --text-muted: #66707C;
 
-  /* Pine-emerald primary */
-  --accent: #1B5647;
-  --accent-hover: #144035;
-  --accent-soft: #E3F0EC;
-  --accent-border: #BED9D0;
+  /* Fresh vibrant mint-emerald primary */
+  --accent: #0A845C;
+  --accent-hover: #086C4B;
+  --accent-soft: #E6F9F2;
+  --accent-border: #B3ECD8;
 
-  /* Warm amber-copper accent */
-  --warm: #C46B1E;
-  --warm-hover: #A85814;
-  --warm-soft: #FBF0E4;
-  --warm-border: #EDD0B0;
+  /* Bright warm amber accent */
+  --warm: #C45B12;
+  --warm-hover: #A64B0C;
+  --warm-soft: #FFF2E6;
+  --warm-border: #F5CFA9;
 
-  /* Honey-brass highlight for dark pine/teal surfaces */
-  --gold: #EBB85E;
-  --gold-text: #16211E;
+  /* Highlight gold */
+  --gold: #F2C96B;
+  --gold-text: #14171A;
 
-  /* Muted slate-indigo metadata accent */
-  --secondary: #43538A;
-  --secondary-soft: #EAEDF6;
+  /* Crisp royal-indigo secondary accent */
+  --secondary: #2F5BD3;
+  --secondary-soft: #EEF3FE;
 
-  /* Soft eucalyptus-cream hero surface (true light theme) */
-  --hero-bg: #E6EFEA;
-  --hero-bg-deep: #DCE8E3;
-  --hero-border: #C5DBD2;
-  --hero-text: #16211E;
-  --hero-text-muted: #3A4D46;
-  --hero-eyebrow: #1B5647;
-  --hero-sublead: #4A5E56;
-  --hero-highlight: #A85410;
-  --hero-shape: rgba(27, 86, 71, 0.06);
-  --hero-toc-bg: rgba(27, 86, 71, 0.08);
-  --hero-toc-border: rgba(27, 86, 71, 0.18);
-  --hero-toc-text: #1B4A3E;
+  /* Airy luminous mint -> ice-aqua -> crisp white hero gradient */
+  --hero-bg-gradient: linear-gradient(135deg, #E2FBF2 0%, #E7F6FF 54%, #F7FFFC 100%);
+  --hero-glow: radial-gradient(circle at 82% 50%, rgba(16, 185, 129, 0.14) 0%, rgba(6, 182, 212, 0.08) 42%, transparent 72%);
+  --hero-border: #C2EBDC;
+  --hero-text: #111827;
+  --hero-text-muted: #374151;
+  --hero-eyebrow: #087A54;
+  --hero-sublead: #4B5563;
+  --hero-highlight: #C45B12;
+  --hero-shape: rgba(14, 159, 110, 0.075);
+  --hero-toc-bg: rgba(255, 255, 255, 0.78);
+  --hero-toc-border: rgba(10, 132, 92, 0.2);
+  --hero-toc-text: #0B6B4B;
 
-  /* Emblem ink colors (light mode: calm pine & warm copper) */
-  --emblem-halo: rgba(27, 86, 71, 0.045);
-  --emblem-core: rgba(255, 255, 255, 0.34);
-  --emblem-line: #1B5647;
-  --emblem-accent: #C46B1E;
+  /* Crisp clearly visible orbital black-hole / horizon emblem (light mode) */
+  --emblem-halo: rgba(16, 185, 129, 0.09);
+  --emblem-core-inner: rgba(15, 23, 42, 0.16);
+  --emblem-core: rgba(14, 116, 144, 0.12);
+  --emblem-core-edge: rgba(16, 185, 129, 0.16);
+  --emblem-line: #0891B2;
+  --emblem-accent: #059669;
+  --emblem-glow: drop-shadow(0 0 12px rgba(16, 185, 129, 0.2));
 
-  /* Safe Haven showcase card (airy misty teal-blue in light mode) */
-  --sh-bg: #E3EFF2;
-  --sh-bg-deep: #D7E7EC;
-  --sh-border: #BFD6DD;
-  --sh-text: #153642;
-  --sh-text-muted: #2F525E;
-  --sh-domain: #426470;
-  --sh-chip-bg: rgba(255, 255, 255, 0.62);
-  --sh-chip-border: rgba(27, 75, 92, 0.16);
-  --sh-chip-text: #1A4554;
-  --sh-shape: rgba(27, 75, 92, 0.065);
-  --sh-shape-warm: rgba(196, 107, 30, 0.1);
-  --sh-medallion-bg: rgba(255, 255, 255, 0.56);
-  --sh-medallion-border: rgba(27, 75, 92, 0.24);
-  --sh-medallion-ring: rgba(196, 107, 30, 0.36);
-  --sh-mark-color: #1B4B5C;
-  --sh-pill-bg: #1B4B5C;
+  /* Safe Haven showcase card (fresh soft sky-aqua -> mint gradient in light mode) */
+  --sh-bg-gradient: linear-gradient(135deg, #E2F4FB 0%, #E7FBF3 100%);
+  --sh-border: #B8DFEA;
+  --sh-text: #0F2F3A;
+  --sh-text-muted: #335460;
+  --sh-domain: #3E606D;
+  --sh-chip-bg: rgba(255, 255, 255, 0.78);
+  --sh-chip-border: rgba(8, 145, 178, 0.2);
+  --sh-chip-text: #0E4A5C;
+  --sh-shape: rgba(6, 182, 212, 0.09);
+  --sh-shape-warm: rgba(16, 185, 129, 0.11);
+  --sh-medallion-bg: rgba(255, 255, 255, 0.78);
+  --sh-medallion-border: rgba(8, 145, 178, 0.28);
+  --sh-medallion-ring: rgba(16, 185, 129, 0.45);
+  --sh-mark-color: #0B7A8F;
+  --sh-pill-bg: linear-gradient(135deg, #0891B2 0%, #0A8F63 100%);
   --sh-pill-text: #FFFFFF;
-  --sh-shadow: 0 18px 40px -18px rgba(27, 75, 92, 0.2), 0 4px 12px rgba(27, 75, 92, 0.06);
-  --sh-shadow-hover: 0 24px 48px -18px rgba(27, 75, 92, 0.28), 0 8px 18px rgba(27, 75, 92, 0.08);
+  --sh-shadow: 0 18px 40px -18px rgba(15, 23, 42, 0.12), 0 4px 12px rgba(15, 23, 42, 0.04);
+  --sh-shadow-hover: 0 24px 48px -18px rgba(15, 23, 42, 0.18), 0 8px 18px rgba(15, 23, 42, 0.06);
 
-  --border: #DED8CE;
-  --border-strong: #C8C0B2;
+  --border: #E5E7EB;
+  --border-strong: #CDD2D9;
   --btn-text: #FFFFFF;
-  --backdrop: rgba(14, 22, 19, 0.44);
+  --backdrop: rgba(15, 23, 42, 0.42);
 
-  --shadow-sm: 0 4px 14px -4px rgba(20, 42, 35, 0.08), 0 1px 3px rgba(20, 42, 35, 0.04);
-  --shadow-card: 0 14px 32px -12px rgba(20, 42, 35, 0.13), 0 3px 10px rgba(20, 42, 35, 0.05);
-  --shadow-card-lift: 0 24px 48px -14px rgba(20, 42, 35, 0.2), 0 8px 18px rgba(20, 42, 35, 0.07);
-  --shadow-hero: 0 18px 42px -20px rgba(20, 64, 53, 0.16), 0 4px 12px -4px rgba(20, 64, 53, 0.06);
-  --shadow-warm: 0 10px 24px -8px rgba(196, 107, 30, 0.4);
+  /* Clean neutral shadows (zero green tint) */
+  --shadow-sm: 0 4px 14px -4px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 14px 32px -12px rgba(15, 23, 42, 0.1), 0 3px 10px rgba(15, 23, 42, 0.04);
+  --shadow-card-lift: 0 24px 48px -14px rgba(15, 23, 42, 0.16), 0 8px 18px rgba(15, 23, 42, 0.06);
+  --shadow-hero: 0 20px 46px -20px rgba(14, 159, 110, 0.18), 0 6px 16px -6px rgba(15, 23, 42, 0.06);
+  --shadow-warm: 0 10px 24px -8px rgba(196, 91, 18, 0.38);
 
   --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -99,81 +103,85 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0D1312;
-    --bg-surface: rgba(20, 29, 26, 0.92);
-    --bg-subtle: #0A0F0E;
-    --header-bg: rgba(13, 19, 18, 0.82);
-    --band-bg: rgba(9, 14, 13, 0.62);
-    --text: #F2F0EA;
-    --text-secondary: #C4CCC8;
-    --text-muted: #8FA099;
+    /* Pure cosmic obsidian-midnight (zero green film) */
+    --bg: #0A0D12;
+    --bg-surface: rgba(18, 22, 30, 0.9);
+    --bg-subtle: #0F131A;
+    --header-bg: rgba(10, 13, 18, 0.82);
+    --band-bg: rgba(14, 18, 25, 0.56);
+    --text: #F4F6F9;
+    --text-secondary: #C5CBD4;
+    --text-muted: #8C96A5;
 
-    --accent: #68C4A4;
-    --accent-hover: #86D4B8;
-    --accent-soft: rgba(104, 196, 164, 0.14);
-    --accent-border: rgba(104, 196, 164, 0.3);
+    /* Luminous mint-emerald primary matching reference palette */
+    --accent: #2EE5A8;
+    --accent-hover: #5CF0BE;
+    --accent-soft: rgba(46, 229, 168, 0.14);
+    --accent-border: rgba(46, 229, 168, 0.34);
 
-    --warm: #E5A052;
-    --warm-hover: #EEB36E;
-    --warm-soft: rgba(229, 160, 82, 0.15);
-    --warm-border: rgba(229, 160, 82, 0.34);
+    --warm: #F2A34A;
+    --warm-hover: #F6B76E;
+    --warm-soft: rgba(242, 163, 74, 0.15);
+    --warm-border: rgba(242, 163, 74, 0.34);
 
-    --gold: #F0C46B;
-    --gold-text: #111917;
+    --gold: #F5CC6E;
+    --gold-text: #0F131A;
 
-    --secondary: #98A9E0;
-    --secondary-soft: rgba(152, 169, 224, 0.15);
+    --secondary: #8EA8F8;
+    --secondary-soft: rgba(142, 168, 248, 0.15);
 
-    /* Deep cosmic pine hero in dark mode */
-    --hero-bg: #174338;
-    --hero-bg-deep: #0E2B24;
-    --hero-border: rgba(140, 204, 182, 0.14);
-    --hero-text: #F7F5F0;
-    --hero-text-muted: rgba(247, 245, 240, 0.84);
-    --hero-eyebrow: rgba(240, 196, 107, 0.86);
-    --hero-sublead: rgba(247, 245, 240, 0.72);
-    --hero-highlight: #F0C46B;
-    --hero-shape: rgba(162, 224, 200, 0.065);
-    --hero-toc-bg: rgba(255, 255, 255, 0.1);
-    --hero-toc-border: rgba(255, 255, 255, 0.2);
+    /* Deep cosmic midnight hero with subtle aqua-mint aurora */
+    --hero-bg-gradient: linear-gradient(140deg, #101622 0%, #0D1420 56%, #0F2022 100%);
+    --hero-glow: radial-gradient(circle at 82% 50%, rgba(46, 229, 168, 0.14) 0%, rgba(34, 211, 238, 0.08) 40%, transparent 72%);
+    --hero-border: rgba(46, 229, 168, 0.22);
+    --hero-text: #F5F7FA;
+    --hero-text-muted: rgba(244, 246, 249, 0.86);
+    --hero-eyebrow: #2EE5A8;
+    --hero-sublead: rgba(215, 222, 232, 0.78);
+    --hero-highlight: #F5CC6E;
+    --hero-shape: rgba(56, 189, 248, 0.075);
+    --hero-toc-bg: rgba(255, 255, 255, 0.09);
+    --hero-toc-border: rgba(255, 255, 255, 0.18);
     --hero-toc-text: #FFFFFF;
 
-    /* Emblem ink colors (dark mode: subtle event-horizon & honey gold) */
-    --emblem-halo: rgba(255, 255, 255, 0.03);
-    --emblem-core: rgba(6, 12, 11, 0.58);
-    --emblem-line: #E6EFEA;
-    --emblem-accent: #F0C46B;
+    /* Luminous cosmic event-horizon emblem (dark mode) */
+    --emblem-halo: rgba(34, 211, 238, 0.08);
+    --emblem-core-inner: rgba(2, 4, 8, 0.92);
+    --emblem-core: rgba(5, 9, 15, 0.82);
+    --emblem-core-edge: rgba(46, 229, 168, 0.2);
+    --emblem-line: #38E8F5;
+    --emblem-accent: #2EE5A8;
+    --emblem-glow: drop-shadow(0 0 14px rgba(46, 229, 168, 0.28));
 
-    /* Deep oceanic teal Safe Haven showcase in dark mode */
-    --sh-bg: #173E4C;
-    --sh-bg-deep: #102B35;
-    --sh-border: rgba(155, 214, 230, 0.14);
+    /* Deep ocean-slate Safe Haven showcase in dark mode */
+    --sh-bg-gradient: linear-gradient(140deg, #0E1F2C 0%, #0C1824 58%, #0E2327 100%);
+    --sh-border: rgba(56, 232, 245, 0.2);
     --sh-text: #FFFFFF;
-    --sh-text-muted: rgba(255, 255, 255, 0.84);
-    --sh-domain: rgba(255, 255, 255, 0.72);
-    --sh-chip-bg: rgba(255, 255, 255, 0.11);
-    --sh-chip-border: rgba(255, 255, 255, 0.2);
-    --sh-chip-text: rgba(255, 255, 255, 0.92);
-    --sh-shape: rgba(155, 214, 230, 0.08);
-    --sh-shape-warm: rgba(235, 184, 94, 0.12);
-    --sh-medallion-bg: rgba(255, 255, 255, 0.08);
-    --sh-medallion-border: rgba(235, 184, 94, 0.36);
-    --sh-medallion-ring: rgba(235, 184, 94, 0.3);
-    --sh-mark-color: #F0C46B;
-    --sh-pill-bg: #F0C46B;
-    --sh-pill-text: #111917;
-    --sh-shadow: 0 24px 52px -20px rgba(0, 0, 0, 0.62);
-    --sh-shadow-hover: 0 30px 60px -20px rgba(0, 0, 0, 0.74);
+    --sh-text-muted: rgba(240, 244, 248, 0.84);
+    --sh-domain: rgba(215, 224, 234, 0.74);
+    --sh-chip-bg: rgba(255, 255, 255, 0.09);
+    --sh-chip-border: rgba(255, 255, 255, 0.18);
+    --sh-chip-text: rgba(245, 248, 252, 0.92);
+    --sh-shape: rgba(56, 232, 245, 0.08);
+    --sh-shape-warm: rgba(46, 229, 168, 0.1);
+    --sh-medallion-bg: rgba(255, 255, 255, 0.06);
+    --sh-medallion-border: rgba(46, 229, 168, 0.36);
+    --sh-medallion-ring: rgba(56, 232, 245, 0.34);
+    --sh-mark-color: #2EE5A8;
+    --sh-pill-bg: linear-gradient(135deg, #2EE5A8 0%, #38E8F5 100%);
+    --sh-pill-text: #0A0D12;
+    --sh-shadow: 0 24px 52px -20px rgba(0, 0, 0, 0.65);
+    --sh-shadow-hover: 0 30px 60px -20px rgba(0, 0, 0, 0.78);
 
-    --border: #232E2A;
-    --border-strong: #34443E;
-    --btn-text: #0F1513;
-    --backdrop: rgba(4, 8, 7, 0.68);
+    --border: #222933;
+    --border-strong: #323C4A;
+    --btn-text: #0A0D12;
+    --backdrop: rgba(4, 6, 10, 0.72);
 
-    --shadow-sm: 0 4px 16px -4px rgba(0, 0, 0, 0.42), 0 1px 4px rgba(0, 0, 0, 0.3);
-    --shadow-card: 0 16px 36px -12px rgba(0, 0, 0, 0.56), 0 3px 10px rgba(0, 0, 0, 0.32);
-    --shadow-card-lift: 0 26px 52px -12px rgba(0, 0, 0, 0.68), 0 8px 18px rgba(0, 0, 0, 0.42);
-    --shadow-hero: 0 26px 56px -18px rgba(0, 0, 0, 0.64), 0 8px 18px -6px rgba(0, 0, 0, 0.36);
+    --shadow-sm: 0 4px 16px -4px rgba(0, 0, 0, 0.45), 0 1px 4px rgba(0, 0, 0, 0.32);
+    --shadow-card: 0 16px 36px -12px rgba(0, 0, 0, 0.58), 0 3px 10px rgba(0, 0, 0, 0.34);
+    --shadow-card-lift: 0 26px 52px -12px rgba(0, 0, 0, 0.7), 0 8px 18px rgba(0, 0, 0, 0.44);
+    --shadow-hero: 0 26px 56px -18px rgba(0, 0, 0, 0.66), 0 8px 18px -6px rgba(0, 0, 0, 0.36);
     --shadow-warm: 0 10px 26px -8px rgba(0, 0, 0, 0.55);
   }
 }
@@ -292,23 +300,23 @@ main {
     pointer-events: none;
     overflow: hidden;
     background-image:
-      radial-gradient(1.5px 1.5px at 8% 14%, rgba(242, 240, 234, 0.34) 50%, transparent 100%),
-      radial-gradient(1px 1px at 22% 38%, rgba(240, 196, 107, 0.3) 50%, transparent 100%),
-      radial-gradient(1.2px 1.2px at 36% 11%, rgba(242, 240, 234, 0.24) 50%, transparent 100%),
-      radial-gradient(1px 1px at 49% 29%, rgba(152, 169, 224, 0.32) 50%, transparent 100%),
-      radial-gradient(1.5px 1.5px at 67% 17%, rgba(242, 240, 234, 0.28) 50%, transparent 100%),
-      radial-gradient(1px 1px at 81% 9%, rgba(240, 196, 107, 0.32) 50%, transparent 100%),
-      radial-gradient(1.4px 1.4px at 92% 31%, rgba(242, 240, 234, 0.3) 50%, transparent 100%),
-      radial-gradient(1px 1px at 13% 62%, rgba(152, 169, 224, 0.28) 50%, transparent 100%),
-      radial-gradient(1.4px 1.4px at 28% 76%, rgba(242, 240, 234, 0.22) 50%, transparent 100%),
-      radial-gradient(1px 1px at 56% 68%, rgba(240, 196, 107, 0.24) 50%, transparent 100%),
-      radial-gradient(1.3px 1.3px at 74% 58%, rgba(242, 240, 234, 0.26) 50%, transparent 100%),
-      radial-gradient(1px 1px at 88% 74%, rgba(152, 169, 224, 0.3) 50%, transparent 100%),
-      radial-gradient(1.2px 1.2px at 18% 91%, rgba(242, 240, 234, 0.26) 50%, transparent 100%),
-      radial-gradient(1px 1px at 44% 89%, rgba(240, 196, 107, 0.22) 50%, transparent 100%),
-      radial-gradient(1.4px 1.4px at 94% 92%, rgba(242, 240, 234, 0.28) 50%, transparent 100%),
-      radial-gradient(60% 50% at 80% 10%, rgba(104, 196, 164, 0.045) 0%, transparent 70%),
-      radial-gradient(50% 45% at 14% 78%, rgba(152, 169, 224, 0.05) 0%, transparent 70%);
+      radial-gradient(1.5px 1.5px at 8% 14%, rgba(244, 246, 249, 0.42) 50%, transparent 100%),
+      radial-gradient(1px 1px at 22% 38%, rgba(46, 229, 168, 0.38) 50%, transparent 100%),
+      radial-gradient(1.2px 1.2px at 36% 11%, rgba(244, 246, 249, 0.3) 50%, transparent 100%),
+      radial-gradient(1px 1px at 49% 29%, rgba(142, 168, 248, 0.38) 50%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 67% 17%, rgba(56, 232, 245, 0.34) 50%, transparent 100%),
+      radial-gradient(1px 1px at 81% 9%, rgba(245, 204, 110, 0.38) 50%, transparent 100%),
+      radial-gradient(1.4px 1.4px at 92% 31%, rgba(244, 246, 249, 0.36) 50%, transparent 100%),
+      radial-gradient(1px 1px at 13% 62%, rgba(142, 168, 248, 0.34) 50%, transparent 100%),
+      radial-gradient(1.4px 1.4px at 28% 76%, rgba(244, 246, 249, 0.28) 50%, transparent 100%),
+      radial-gradient(1px 1px at 56% 68%, rgba(46, 229, 168, 0.3) 50%, transparent 100%),
+      radial-gradient(1.3px 1.3px at 74% 58%, rgba(244, 246, 249, 0.32) 50%, transparent 100%),
+      radial-gradient(1px 1px at 88% 74%, rgba(56, 232, 245, 0.34) 50%, transparent 100%),
+      radial-gradient(1.2px 1.2px at 18% 91%, rgba(244, 246, 249, 0.3) 50%, transparent 100%),
+      radial-gradient(1px 1px at 44% 89%, rgba(245, 204, 110, 0.28) 50%, transparent 100%),
+      radial-gradient(1.4px 1.4px at 94% 92%, rgba(244, 246, 249, 0.34) 50%, transparent 100%),
+      radial-gradient(58% 48% at 82% 8%, rgba(56, 232, 245, 0.055) 0%, transparent 70%),
+      radial-gradient(48% 44% at 14% 78%, rgba(142, 168, 248, 0.055) 0%, transparent 70%);
   }
 
   .spark-star {
@@ -319,19 +327,19 @@ main {
   }
 
   .spark-star.is-gold {
-    color: rgba(240, 196, 107, 0.85);
-    filter: drop-shadow(0 0 6px rgba(240, 196, 107, 0.22));
+    color: rgba(245, 204, 110, 0.9);
+    filter: drop-shadow(0 0 6px rgba(245, 204, 110, 0.26));
   }
 
   .spark-star.is-mist {
-    color: rgba(230, 239, 234, 0.8);
+    color: rgba(235, 244, 250, 0.88);
     animation-name: starTwinkleSoft;
-    filter: drop-shadow(0 0 5px rgba(230, 239, 234, 0.16));
+    filter: drop-shadow(0 0 5px rgba(235, 244, 250, 0.2));
   }
 
   .spark-star.is-indigo {
-    color: rgba(152, 169, 224, 0.78);
-    filter: drop-shadow(0 0 6px rgba(152, 169, 224, 0.18));
+    color: rgba(56, 232, 245, 0.82);
+    filter: drop-shadow(0 0 6px rgba(56, 232, 245, 0.24));
   }
 
   .spark-star.s1 { width: 15px; height: 15px; top: 12%; left: 4.5%; animation-duration: 7.4s; animation-delay: -1.2s; }
@@ -350,8 +358,8 @@ main {
     position: absolute;
     pointer-events: none;
     z-index: 2;
-    fill: rgba(240, 196, 107, 0.72);
-    filter: drop-shadow(0 0 6px rgba(240, 196, 107, 0.28));
+    fill: rgba(46, 229, 168, 0.85);
+    filter: drop-shadow(0 0 8px rgba(46, 229, 168, 0.35));
     animation: starTwinkle 7.2s ease-in-out infinite;
   }
 
@@ -369,7 +377,8 @@ main {
     height: 10px;
     bottom: 22%;
     right: 41%;
-    fill: rgba(230, 239, 234, 0.68);
+    fill: rgba(56, 232, 245, 0.82);
+    filter: drop-shadow(0 0 6px rgba(56, 232, 245, 0.3));
     animation-name: starTwinkleSoft;
     animation-duration: 8.9s;
     animation-delay: -3.9s;
@@ -739,7 +748,7 @@ button:focus-visible {
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-xl);
-  background: linear-gradient(145deg, var(--hero-bg) 0%, var(--hero-bg-deep) 100%);
+  background: var(--hero-glow), var(--hero-bg-gradient);
   border: 1px solid var(--hero-border);
   color: var(--hero-text);
   padding: clamp(2.5rem, 6vw, 4.75rem) clamp(1.6rem, 5vw, 4.25rem);
@@ -748,11 +757,11 @@ button:focus-visible {
 
 .hero-bg-emblem {
   position: absolute;
-  right: -64px;
+  right: -54px;
   top: 50%;
   transform: translateY(-50%);
-  width: clamp(260px, 38vw, 420px);
-  height: clamp(260px, 38vw, 420px);
+  width: clamp(270px, 39vw, 430px);
+  height: clamp(270px, 39vw, 430px);
   pointer-events: none;
   z-index: 1;
 }
@@ -761,16 +770,17 @@ button:focus-visible {
   width: 100%;
   height: 100%;
   overflow: visible;
+  filter: var(--emblem-glow);
 }
 
 .poster-orbit {
   transform-origin: 180px 180px;
-  animation: slowOrbit 56s linear infinite;
+  animation: slowOrbit 28s linear infinite;
 }
 
 .poster-orbit-reverse {
   transform-origin: 180px 180px;
-  animation: slowOrbitReverse 72s linear infinite;
+  animation: slowOrbitReverse 38s linear infinite;
 }
 
 .hero-copy {
@@ -1225,7 +1235,7 @@ button:focus-visible {
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-xl);
-  background: linear-gradient(145deg, var(--sh-bg) 0%, var(--sh-bg-deep) 100%);
+  background: var(--sh-bg-gradient);
   border: 1px solid var(--sh-border);
   color: var(--sh-text);
   padding: clamp(2rem, 4.4vw, 3.25rem) clamp(1.6rem, 4.4vw, 3.4rem);
@@ -1275,7 +1285,7 @@ button:focus-visible {
   gap: 0.4rem;
   padding: 0.38rem 0.9rem;
   border-radius: var(--radius-pill);
-  background-color: var(--sh-pill-bg);
+  background: var(--sh-pill-bg);
   color: var(--sh-pill-text);
   font-size: 0.72rem;
   font-weight: 700;
@@ -1525,7 +1535,7 @@ button:focus-visible {
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-xl);
-  background: linear-gradient(145deg, var(--hero-bg) 0%, var(--hero-bg-deep) 100%);
+  background: var(--hero-glow), var(--hero-bg-gradient);
   border: 1px solid var(--hero-border);
   color: var(--hero-text);
   padding: clamp(2.1rem, 4.8vw, 3.4rem) clamp(1.5rem, 4.5vw, 3.5rem);
@@ -1739,23 +1749,28 @@ button:focus-visible {
     gap: 1rem;
   }
 
+  .hero-wrap .hero-card {
+    padding-bottom: 15.2rem;
+  }
+
   .hero-bg-emblem {
-    right: -94px;
-    bottom: -82px;
+    left: 50%;
+    right: auto;
+    bottom: 10px;
     top: auto;
-    transform: none;
-    width: 240px;
-    height: 240px;
-    opacity: 0.36;
+    transform: translateX(-50%);
+    width: 212px;
+    height: 212px;
+    opacity: 0.96;
   }
 
   .hero-spark.is-one {
-    top: 10%;
+    top: 9%;
     right: 7%;
   }
 
   .hero-spark.is-two {
-    top: 18%;
+    top: 17%;
     right: 15%;
     bottom: auto;
   }
