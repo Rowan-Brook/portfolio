@@ -1,26 +1,17 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#121615">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F3EE">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1513">
   <title>Legal &amp; Policies - Nodirjon Tolipov - Rowan Brook</title>
   <meta name="description" content="Privacy notice, terms of use, Safe Haven initiative disclaimer, and contact information for the portfolio of Nodirjon Tolipov (Rowan Brook).">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231B5647'/%3E%3Ctext x='32' y='43' text-anchor='middle' fill='%23EBB85E' font-family='Georgia,serif' font-size='30' font-weight='700'%3ERB%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem("site_theme");
-        if (t === "light" || t === "dark") {
-          document.documentElement.setAttribute("data-theme", t);
-          var m = document.querySelector('meta[name="theme-color"]');
-          if (m) m.setAttribute("content", t === "light" ? "#FAF8F4" : "#121615");
-        }
-      } catch (_) {}
-    })();
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,53 +19,45 @@
 
   <header class="site-header">
     <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Rowan Brook home">
+        <span class="brand-monogram" aria-hidden="true">RB</span>
+        <span>Rowan Brook</span>
+      </a>
+
       <a href="index.html" class="back-link">
         <span aria-hidden="true">←</span>
         <span>Back to portfolio</span>
       </a>
-
-      <div class="header-controls">
-        <button
-          type="button"
-          id="themeToggleBtn"
-          aria-label="Switch to light theme"
-          aria-pressed="true"
-          class="control-btn control-icon-btn"
-        >
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41-1.41"/>
-          </svg>
-        </button>
-      </div>
     </div>
   </header>
 
   <main id="main-content">
-    <section class="legal-header">
+    <section class="legal-header-wrap">
       <div class="container">
-        <h1 class="legal-title">Legal &amp; Policies</h1>
-        <p class="legal-lead">
-          Foundational privacy, usage, and initiative notices for this personal portfolio.
-        </p>
-        <p class="legal-meta">Last updated: December 2026</p>
+        <div class="legal-hero-card">
+          <div class="hero-shape hero-shape-one" aria-hidden="true"></div>
+          <div class="hero-shape hero-shape-two" aria-hidden="true"></div>
 
-        <nav class="legal-toc" aria-label="Legal sections">
-          <a href="#privacy">1. Privacy Notice</a>
-          <a href="#terms">2. Terms of Use</a>
-          <a href="#initiative">3. Safe Haven Notice</a>
-          <a href="#contact">4. Contact &amp; Third-Party Services</a>
-        </nav>
+          <h1 class="legal-title">Legal &amp; Policies</h1>
+          <p class="legal-lead">
+            Foundational privacy, usage, and initiative notices for this personal portfolio.
+          </p>
+          <p class="legal-meta">Last updated: December 2026</p>
+
+          <nav class="legal-toc" aria-label="Legal sections">
+            <a href="#privacy">1. Privacy Notice</a>
+            <a href="#terms">2. Terms of Use</a>
+            <a href="#initiative">3. Safe Haven Notice</a>
+            <a href="#contact">4. Contact &amp; Third-Party Services</a>
+          </nav>
+        </div>
       </div>
     </section>
 
     <section class="legal-content">
       <div class="container">
         <div class="legal-stack">
-          <article id="privacy" class="legal-section">
+          <article id="privacy" class="legal-section" data-reveal>
             <h2>1. Privacy Notice</h2>
 
             <h3>General Scope</h3>
@@ -82,13 +65,13 @@
               This website is the personal informational portfolio of <strong>Nodirjon Tolipov (Rowan Brook)</strong>. It contains no registration forms, user accounts, databases, payment gateways, or behavioral tracking scripts.
             </p>
 
-            <h3>Technical &amp; Local Storage Data</h3>
+            <h3>Technical &amp; Display Data</h3>
             <ul class="legal-list">
               <li>
                 <strong>Connection metadata:</strong> When you load this site, your browser automatically shares standard network information (such as IP address and browser type) with the static hosting provider and web font delivery service to render the page.
               </li>
               <li>
-                <strong>Theme preference:</strong> Your light/dark mode choice is stored locally in your browser via <code>localStorage</code> under the key <code>site_theme</code>. It is never sent to a server.
+                <strong>System color scheme:</strong> Light and dark appearance follows your device or browser preference automatically. This site does not store theme preferences or any personal data in browser storage.
               </li>
               <li>
                 <strong>No advertising cookies:</strong> This site does not set advertising cookies or run third-party analytics.
@@ -101,12 +84,12 @@
             </p>
           </article>
 
-          <article id="terms" class="legal-section">
+          <article id="terms" class="legal-section" data-reveal>
             <h2>2. Terms of Use</h2>
 
             <h3>Acceptance &amp; Informational Purpose</h3>
             <p>
-              By browsing this website, you agree to these Terms of Use. All content &mdash; including professional background, education details, and project overviews &mdash; is provided strictly for informational purposes and does not constitute a binding offer, legal advice, or financial recommendation.
+              By browsing this website, you agree to these Terms of Use. All content - including professional background, education details, and project overviews - is provided strictly for informational purposes and does not constitute a binding offer, legal advice, or financial recommendation.
             </p>
 
             <h3>Intellectual Property &amp; Attribution</h3>
@@ -120,7 +103,7 @@
             </p>
           </article>
 
-          <article id="initiative" class="legal-section">
+          <article id="initiative" class="legal-section" data-reveal>
             <h2>3. Safe Haven Notice</h2>
 
             <h3>Early-Stage Initiative Status</h3>
@@ -134,7 +117,7 @@
             </p>
           </article>
 
-          <article id="contact" class="legal-section">
+          <article id="contact" class="legal-section" data-reveal>
             <h2>4. Contact &amp; Third-Party Services</h2>
 
             <h3>External Platforms</h3>
@@ -167,7 +150,10 @@
         </div>
       </div>
 
-      <div class="footer-copy">&copy; 2026 Nodirjon Tolipov - Rowan Brook</div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footerYear">2026</span> Nodirjon Tolipov - Rowan Brook</span>
+        <a href="https://rowan-brook.github.io/safehaven.org/" target="_blank" rel="noopener noreferrer" class="footer-sibling-link">Safe Haven Initiative ↗</a>
+      </div>
     </div>
   </footer>
 
